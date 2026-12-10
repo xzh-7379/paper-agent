@@ -1,0 +1,11 @@
+[
+  {"short": "ReAct", "title": "ReAct: Synergizing Reasoning and Acting in Language Models", "arxiv_id": "2210.03629"},
+  {"short": "Reflexion", "title": "Reflexion: Language Agents with Verbal Reinforcement Learning", "arxiv_id": "2303.11366"},
+  {"short": "Toolformer", "title": "Toolformer: Language Models Can Teach Themselves to Use Tools", "arxiv_id": "2302.04761"},
+  {"short": "CoT", "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models", "arxiv_id": "2201.11903"},
+  {"short": "ToT", "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models", "arxiv_id": "2305.10601"},
+  {"short": "RAG", "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "arxiv_id": "2005.11401"},
+  {"short": "Self-RAG", "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection", "arxiv_id": "2310.11511"},
+  {"short": "CRAG", "title": "Corrective Retrieval Augmented Generation", "arxiv_id": "2401.15884"},
+  {"short": "GenerativeAgents", "title": "Generative Agents: Interactive Simulacra of Human Behavior", "arxiv_id": "2304.03442"}
+]
