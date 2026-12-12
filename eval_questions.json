@@ -218,7 +218,7 @@
     "answerable": true,
     "paper": "CoT",
     "pages": [
-      4
+      4,16
     ],
     "lang": "zh",
     "named": false,
