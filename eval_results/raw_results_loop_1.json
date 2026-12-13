@@ -1,0 +1,973 @@
+[
+  {
+    "id": "q01",
+    "question": "Self-RAG 里的反思 token 是干什么用的？",
+    "answerable": true,
+    "paper": "Self-RAG",
+    "pages": [
+      1,
+      2,
+      4,
+      17
+    ],
+    "top_score": 0.3845744729042053,
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 4,
+        "score": 0.3845744729042053
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 2,
+        "score": 0.39559388160705566
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 17,
+        "score": 0.4048106372356415
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "Four types of reflection tokens used in SELF-RAG",
+    "queries": [
+      "Self-RAG 里的反思 token 是干什么用的？"
+    ],
+    "scores": [
+      0.3845744729042053
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q02",
+    "question": "How does ReAct combine reasoning and acting?",
+    "answerable": true,
+    "paper": "ReAct",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "top_score": 0.39131414890289307,
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 2,
+        "score": 0.39131414890289307
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.40054166316986084
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.4042336344718933
+      }
+    ],
+    "lang": "en",
+    "named": true,
+    "evidence": "a general paradigm to combine reasoning and acting with language models",
+    "queries": [
+      "How does ReAct combine reasoning and acting?"
+    ],
+    "scores": [
+      0.39131414890289307
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q03",
+    "question": "MemGPT 是怎么管理长期记忆的？",
+    "answerable": false,
+    "paper": null,
+    "pages": [],
+    "top_score": 0.5896737575531006,
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.5896737575531006
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.5986362099647522
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 4,
+        "score": 0.6064236164093018
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "",
+    "queries": [
+      "MemGPT 是怎么管理长期记忆的？",
+      "MemGPT long term memory management mechanism",
+      "MemGPT persistent memory management approach"
+    ],
+    "scores": [
+      0.5416526794433594,
+      0.5095778107643127,
+      0.5896737575531006
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q04",
+    "question": "ReAct是什么",
+    "answerable": true,
+    "paper": "ReAct",
+    "pages": [
+      1,
+      2
+    ],
+    "top_score": 0.3509158492088318,
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 2,
+        "score": 0.3509158492088318
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.3680257201194763
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.39522862434387207
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "generate both reasoning traces and task-specific actions in an interleaved manner",
+    "queries": [
+      "ReAct是什么",
+      "overview of Reasoning and Acting framework in language models"
+    ],
+    "scores": [
+      0.5112314224243164,
+      0.3509158492088318
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q05",
+    "question": "在多跳问答任务里，智能体可以用哪几种动作和维基百科交互？",
+    "answerable": true,
+    "paper": "ReAct",
+    "pages": [
+      4
+    ],
+    "top_score": 0.4713313579559326,
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 4,
+        "score": 0.4713313579559326
+      },
+      {
+        "paper": "ReAct",
+        "page": 4,
+        "score": 0.5022509098052979
+      },
+      {
+        "paper": "Reflexion",
+        "page": 17,
+        "score": 0.5033210515975952
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "We design a simple Wikipedia web API with three types of actions",
+    "queries": [
+      "在多跳问答任务里，智能体可以用哪几种动作和维基百科交互？",
+      "actions used by agents to interact with Wikipedia in multi-hop question answering"
+    ],
+    "scores": [
+      0.5019335746765137,
+      0.4713313579559326
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q06",
+    "question": "How can critique tokens be inserted into the training data offline so that no critic model is needed during training?",
+    "answerable": true,
+    "paper": "Self-RAG",
+    "pages": [
+      2,
+      4,
+      5
+    ],
+    "top_score": 0.4143389165401459,
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 5,
+        "score": 0.4143389165401459
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 5,
+        "score": 0.44835197925567627
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 6,
+        "score": 0.4569818079471588
+      }
+    ],
+    "lang": "en",
+    "named": false,
+    "evidence": "are inserted offline into the original corpus by a trained critic model",
+    "queries": [
+      "How can critique tokens be inserted into the training data offline so that no critic model is needed during training?"
+    ],
+    "scores": [
+      0.4143389165401459
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q07",
+    "question": "CRAG 的检索评估器是做什么的？",
+    "answerable": true,
+    "paper": "CRAG",
+    "pages": [
+      2,
+      4,
+      5
+    ],
+    "top_score": 0.4017027020454407,
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 4,
+        "score": 0.4017027020454407
+      },
+      {
+        "paper": "CRAG",
+        "page": 4,
+        "score": 0.4229910969734192
+      },
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.4242798388004303
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "is adopted for initializing the retrieval evaluator and fine-tuned",
+    "queries": [
+      "CRAG 的检索评估器是做什么的？"
+    ],
+    "scores": [
+      0.4017027020454407
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q08",
+    "question": "检索回来的文档被判定为不正确时，为什么要丢掉它们、改用网络搜索？",
+    "answerable": true,
+    "paper": "CRAG",
+    "pages": [
+      2,
+      3,
+      6
+    ],
+    "top_score": 0.4987180829048157,
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 5,
+        "score": 0.4987180829048157
+      },
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.5118402242660522
+      },
+      {
+        "paper": "CRAG",
+        "page": 6,
+        "score": 0.5228320360183716
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "If the action Incorrect is triggered, the retrieved documents will be discarded",
+    "queries": [
+      "检索回来的文档被判定为不正确时，为什么要丢掉它们、改用网络搜索？",
+      "reasons to replace incorrect retrieved documents with web search"
+    ],
+    "scores": [
+      0.5382518768310547,
+      0.4987180829048157
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q09",
+    "question": "How are retrieved documents broken into strips, filtered, and recombined before generation?",
+    "answerable": true,
+    "paper": "CRAG",
+    "pages": [
+      3,
+      6
+    ],
+    "top_score": 0.4522724151611328,
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.4522724151611328
+      },
+      {
+        "paper": "CRAG",
+        "page": 5,
+        "score": 0.4905310571193695
+      },
+      {
+        "paper": "CRAG",
+        "page": 6,
+        "score": 0.520254373550415
+      }
+    ],
+    "lang": "en",
+    "named": false,
+    "evidence": "we segmented the retrieved results into internal strips",
+    "queries": [
+      "How are retrieved documents broken into strips, filtered, and recombined before generation?"
+    ],
+    "scores": [
+      0.4522724151611328
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q10",
+    "question": "RAG-Sequence 和 RAG-Token 有什么区别？",
+    "answerable": true,
+    "paper": "RAG",
+    "pages": [
+      1,
+      3
+    ],
+    "top_score": 0.4767829179763794,
+    "results": [
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.4767829179763794
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.4957103729248047
+      },
+      {
+        "paper": "RAG",
+        "page": 4,
+        "score": 0.5273148417472839
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "The second approach, RAG-Token, can predict each target token based on a different document",
+    "queries": [
+      "RAG-Sequence 和 RAG-Token 有什么区别？"
+    ],
+    "scores": [
+      0.4767829179763794
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q11",
+    "question": "参数化记忆和非参数化记忆分别指什么？",
+    "answerable": true,
+    "paper": "RAG",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "top_score": 0.6256923675537109,
+    "results": [
+      {
+        "paper": "RAG",
+        "page": 19,
+        "score": 0.6256923675537109
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.6326242685317993
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 22,
+        "score": 0.6329759955406189
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "non-parametric memory is a dense vector index of Wikipedia",
+    "queries": [
+      "参数化记忆和非参数化记忆分别指什么？",
+      "definition of parametric and non-parametric memory",
+      "difference between parametric and non-parametric memory"
+    ],
+    "scores": [
+      0.6045311093330383,
+      0.6149604320526123,
+      0.6256923675537109
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q12",
+    "question": "Reflexion 的智能体是怎么从失败中学习的？",
+    "answerable": true,
+    "paper": "Reflexion",
+    "pages": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "top_score": 0.37786388397216797,
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 2,
+        "score": 0.37786388397216797
+      },
+      {
+        "paper": "Reflexion",
+        "page": 4,
+        "score": 0.39768463373184204
+      },
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4073649048805237
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "maintain their own reflective text in an episodic memory buffer",
+    "queries": [
+      "Reflexion 的智能体是怎么从失败中学习的？"
+    ],
+    "scores": [
+      0.37786388397216797
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q13",
+    "question": "Which method reaches 91% pass@1 on the HumanEval coding benchmark?",
+    "answerable": true,
+    "paper": "Reflexion",
+    "pages": [
+      1,
+      8
+    ],
+    "top_score": 0.3916643559932709,
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 7,
+        "score": 0.3916643559932709
+      },
+      {
+        "paper": "Reflexion",
+        "page": 8,
+        "score": 0.45304054021835327
+      },
+      {
+        "paper": "Reflexion",
+        "page": 8,
+        "score": 0.46202072501182556
+      }
+    ],
+    "lang": "en",
+    "named": false,
+    "evidence": "Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark",
+    "queries": [
+      "Which method reaches 91% pass@1 on the HumanEval coding benchmark?"
+    ],
+    "scores": [
+      0.3916643559932709
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q14",
+    "question": "Toolformer 怎么判断一个 API 调用值得保留？",
+    "answerable": true,
+    "paper": "Toolformer",
+    "pages": [
+      2,
+      3
+    ],
+    "top_score": 0.4155670404434204,
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 3,
+        "score": 0.4155670404434204
+      },
+      {
+        "paper": "Toolformer",
+        "page": 9,
+        "score": 0.42419856786727905
+      },
+      {
+        "paper": "Toolformer",
+        "page": 10,
+        "score": 0.4304409921169281
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "we thus only keep API calls for which",
+    "queries": [
+      "Toolformer 怎么判断一个 API 调用值得保留？"
+    ],
+    "scores": [
+      0.4155670404434204
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q15",
+    "question": "哪个模型用到了计算器、问答系统、搜索引擎、翻译系统和日历这几种工具？",
+    "answerable": true,
+    "paper": "Toolformer",
+    "pages": [
+      1,
+      4
+    ],
+    "top_score": 0.43650615215301514,
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 4,
+        "score": 0.43650615215301514
+      },
+      {
+        "paper": "Toolformer",
+        "page": 4,
+        "score": 0.4675939381122589
+      },
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.48106375336647034
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "including a calculator, a Q&A system, a search engine, a translation system, and a calendar",
+    "queries": [
+      "哪个模型用到了计算器、问答系统、搜索引擎、翻译系统和日历这几种工具？"
+    ],
+    "scores": [
+      0.43650615215301514
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q16",
+    "question": "CoT是什么",
+    "answerable": true,
+    "paper": "CoT",
+    "pages": [
+      1,
+      2
+    ],
+    "top_score": 0.40982556343078613,
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.40982556343078613
+      },
+      {
+        "paper": "CoT",
+        "page": 3,
+        "score": 0.42734095454216003
+      },
+      {
+        "paper": "CoT",
+        "page": 24,
+        "score": 0.44017085433006287
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "A chain of thought is a series of intermediate natural language reasoning steps",
+    "queries": [
+      "CoT是什么",
+      "definition and explanation of chain of thought prompting"
+    ],
+    "scores": [
+      0.5559009313583374,
+      0.40982556343078613
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q17",
+    "question": "在提示里给出中间推理步骤，为什么对小模型没有帮助？",
+    "answerable": true,
+    "paper": "CoT",
+    "pages": [
+      4,
+      16
+    ],
+    "top_score": 0.42832043766975403,
+    "results": [
+      {
+        "paper": "CoT",
+        "page": 9,
+        "score": 0.42832043766975403
+      },
+      {
+        "paper": "CoT",
+        "page": 2,
+        "score": 0.43772053718566895
+      },
+      {
+        "paper": "CoT",
+        "page": 28,
+        "score": 0.4636850953102112
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "chain-of-thought prompting does not positively impact performance for small models",
+    "queries": [
+      "在提示里给出中间推理步骤，为什么对小模型没有帮助？"
+    ],
+    "scores": [
+      0.42832043766975403
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q18",
+    "question": "Tree of Thoughts 用了哪些搜索算法？",
+    "answerable": true,
+    "paper": "ToT",
+    "pages": [
+      2,
+      4
+    ],
+    "top_score": 0.36672624945640564,
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 4,
+        "score": 0.36672624945640564
+      },
+      {
+        "paper": "ToT",
+        "page": 4,
+        "score": 0.43483561277389526
+      },
+      {
+        "paper": "ToT",
+        "page": 2,
+        "score": 0.44698190689086914
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "We explore two relatively simple search algorithms",
+    "queries": [
+      "Tree of Thoughts 用了哪些搜索算法？"
+    ],
+    "scores": [
+      0.36672624945640564
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q19",
+    "question": "On the Game of 24 task, what success rate does GPT-4 with chain-of-thought reach, and how much does deliberate search improve it?",
+    "answerable": true,
+    "paper": "ToT",
+    "pages": [
+      1,
+      6
+    ],
+    "top_score": 0.3938187062740326,
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 5,
+        "score": 0.3938187062740326
+      },
+      {
+        "paper": "ToT",
+        "page": 6,
+        "score": 0.41905108094215393
+      },
+      {
+        "paper": "ToT",
+        "page": 5,
+        "score": 0.4220963716506958
+      }
+    ],
+    "lang": "en",
+    "named": false,
+    "evidence": "while GPT-4 with chain-of-thought prompting only solved 4% of tasks",
+    "queries": [
+      "On the Game of 24 task, what success rate does GPT-4 with chain-of-thought reach, and how much does deliberate search improve it?"
+    ],
+    "scores": [
+      0.3938187062740326
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q20",
+    "question": "Generative Agents 检索记忆时按哪几个因素打分？",
+    "answerable": true,
+    "paper": "GenerativeAgents",
+    "pages": [
+      2,
+      9
+    ],
+    "top_score": 0.3257060647010803,
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3257060647010803
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3547378182411194
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.41967761516571045
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "A memory retrieval model combines relevance, recency, and importance",
+    "queries": [
+      "Generative Agents 检索记忆时按哪几个因素打分？"
+    ],
+    "scores": [
+      0.3257060647010803
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q21",
+    "question": "How did the agents in the simulated town end up throwing a Valentine's Day party together?",
+    "answerable": true,
+    "paper": "GenerativeAgents",
+    "pages": [
+      1,
+      7
+    ],
+    "top_score": 0.34503984451293945,
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 7,
+        "score": 0.34503984451293945
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 16,
+        "score": 0.40019339323043823
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 15,
+        "score": 0.45867055654525757
+      }
+    ],
+    "lang": "en",
+    "named": false,
+    "evidence": "five agents, including Klaus and Maria, show up at Hobbs Cafe at 5 pm",
+    "queries": [
+      "How did the agents in the simulated town end up throwing a Valentine's Day party together?"
+    ],
+    "scores": [
+      0.34503984451293945
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q22",
+    "question": "HyDE 是怎么用假设文档来改进检索的？",
+    "answerable": false,
+    "paper": null,
+    "pages": [],
+    "top_score": 0.5062188506126404,
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.5062188506126404
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.5133917331695557
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 27,
+        "score": 0.5186166763305664
+      }
+    ],
+    "lang": "zh",
+    "named": true,
+    "evidence": "",
+    "queries": [
+      "HyDE 是怎么用假设文档来改进检索的？",
+      "how hypothetical document embeddings improve information retrieval",
+      "mechanisms of hypothetical document embeddings for information retrieval"
+    ],
+    "scores": [
+      0.549115777015686,
+      0.5235264897346497,
+      0.5062188506126404
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q23",
+    "question": "How does Graph of Thoughts differ from tree-based reasoning?",
+    "answerable": false,
+    "paper": null,
+    "pages": [],
+    "top_score": 0.4715208411216736,
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.4715208411216736
+      },
+      {
+        "paper": "ToT",
+        "page": 2,
+        "score": 0.5038395524024963
+      },
+      {
+        "paper": "ToT",
+        "page": 9,
+        "score": 0.5185264945030212
+      }
+    ],
+    "lang": "en",
+    "named": true,
+    "evidence": "",
+    "queries": [
+      "How does Graph of Thoughts differ from tree-based reasoning?"
+    ],
+    "scores": [
+      0.4715208411216736
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q24",
+    "question": "怎么把大模型量化到 4-bit 来降低显存占用？",
+    "answerable": false,
+    "paper": null,
+    "pages": [],
+    "top_score": 0.5340381264686584,
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 14,
+        "score": 0.5340381264686584
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 12,
+        "score": 0.5674059391021729
+      },
+      {
+        "paper": "CRAG",
+        "page": 12,
+        "score": 0.5812495350837708
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "",
+    "queries": [
+      "怎么把大模型量化到 4-bit 来降低显存占用？",
+      "memory-efficient 4-bit quantization for large language models",
+      "4-bit quantization methods for memory reduction in large language models"
+    ],
+    "scores": [
+      0.6123166680335999,
+      0.5335169434547424,
+      0.5340381264686584
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q25",
+    "question": "红烧肉怎么做？",
+    "answerable": false,
+    "paper": null,
+    "pages": [],
+    "top_score": 0.8525494337081909,
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.8525494337081909
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.8556130528450012
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.8568071126937866
+      }
+    ],
+    "lang": "zh",
+    "named": false,
+    "evidence": "",
+    "queries": [
+      "红烧肉怎么做？",
+      "cooking method for braised pork belly",
+      "traditional recipe and preparation of braised pork belly"
+    ],
+    "scores": [
+      0.7671331763267517,
+      0.8361945152282715,
+      0.8525494337081909
+    ],
+    "decision": "no_answer"
+  }
+]
