@@ -14,9 +14,22 @@ embeddings = GoogleGenerativeAIEmbeddings(
 db = FAISS.load_local("index",embeddings,allow_dangerous_deserialization=True)
 print(f"论文库已加载，共 {db.index.ntotal} 条")
 
-def search(question,k=3):
-    results = db.similarity_search_with_score(question,k=k)
-    return results
+def search(question, k=3, paper=None):
+    if paper is None:
+        # 不指定论文：在全库里搜，和原来一样
+        results = db.similarity_search_with_score(question, k=k)
+    else:
+        # 5.3：指定论文，只在这篇论文的块里搜（对比题分开检索用）
+        results = db.similarity_search_with_score(
+            question,
+            k=k,
+            filter={"paper": paper},     # 只留 metadata["paper"] 等于这个值的块
+            fetch_k=db.index.ntotal,     # 先取出全部块再过滤；默认只取前 20 块，可能一块这篇论文的都没有，取出前20块再过滤
+        )
+    clean = []
+    for doc, score in results:
+        clean.append((doc, float(score)))   # numpy.float32 → 普通 float，存档、JSON 才认得
+    return clean
 
 if __name__ == "__main__":
     results = search("ReAct 是怎么把推理和行动结合起来的？")
