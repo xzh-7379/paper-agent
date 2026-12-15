@@ -2,7 +2,8 @@ import os                                                   # 用 os.getenv 读 
 from dotenv import load_dotenv                              # 把 .env 文件读进环境变量
 from langchain_google_genai import GoogleGenerativeAIEmbeddings  # embedding 模型，把问题变成向量
 from langchain_community.vectorstores import FAISS          # FAISS 向量库，用 load_local 读库
-
+from pypdf import PdfReader
+import unicodedata
 
 load_dotenv()
 
@@ -30,6 +31,19 @@ def search(question, k=3, paper=None):
     for doc, score in results:
         clean.append((doc, float(score)))   # numpy.float32 → 普通 float，存档、JSON 才认得
     return clean
+
+def get_full_text(paper: str):
+    pdf_path = os.path.join("papers", f"{paper}.pdf")
+    reader = PdfReader(pdf_path)
+    all_text = []                                  # 装每一页的文字
+    for i, page in enumerate(reader.pages, start=1):
+        text = page.extract_text()                 # 这一页的文字
+        # 统一把特殊字符换成普通字符
+        text = unicodedata.normalize("NFKC", text)
+        if text.strip() == "":
+            continue
+        all_text.append(f"[第{i}页]\n{text}")
+    return "\n".join(all_text)
 
 if __name__ == "__main__":
     results = search("ReAct 是怎么把推理和行动结合起来的？")
