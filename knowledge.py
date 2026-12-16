@@ -5,6 +5,9 @@ from langchain_community.vectorstores import FAISS          # FAISS 向量库，
 from pypdf import PdfReader
 import unicodedata
 import sys                      # 用 sys.stderr，打印到错误输出
+from langchain_core.documents import Document      # 一页文字 + 它的论文名和页码
+import time                                                          # 每批之间等一会儿
+from langchain_text_splitters import RecursiveCharacterTextSplitter  # 切块，阶段 1 用过
 
 load_dotenv()
 
@@ -15,6 +18,10 @@ embeddings = GoogleGenerativeAIEmbeddings(
 
 db = FAISS.load_local("index",embeddings,allow_dangerous_deserialization=True)
 print(f"论文库已加载，共 {db.index.ntotal} 条",file = sys.stderr)
+
+BATCH_SIZE = 50        # 每批 50 块
+WAIT_SECONDS = 60      # 两批之间等 60 秒（免费层每分钟 100 块）
+splitter = RecursiveCharacterTextSplitter(chunk_size=1300, chunk_overlap=200)   # 和建库时一样
 
 def search(question, k=3, paper=None):
     if paper is None:
@@ -45,6 +52,37 @@ def get_full_text(paper: str):
             continue
         all_text.append(f"[第{i}页]\n{text}")
     return "\n\n".join(all_text)
+
+# 把一篇 PDF 读成一页一个 Document，和 build_index.py 里的做法一样
+def read_pages(pdf_path, paper):
+    docs = []
+    reader = PdfReader(pdf_path)
+    for i, page in enumerate(reader.pages, start=1):
+        text = unicodedata.normalize("NFKC", page.extract_text())
+        if text.strip() == "":
+            continue
+        docs.append(Document(page_content=text, metadata={"paper": paper, "page": i}))
+    return docs
+
+# 把一篇论文加进向量库，返回加了多少块。出错会抛异常，库不会变
+def add_docs(docs):
+    # 1. 切块，把文字和 metadata 分开放
+    chunks = splitter.split_documents(docs)
+    texts = [c.page_content for c in chunks]
+    metadatas = [c.metadata for c in chunks]
+
+    # 2. 分批算向量，先放在 vectors 里
+    vectors = []
+    for i in range(0, len(texts), BATCH_SIZE):
+        if i > 0:
+            time.sleep(WAIT_SECONDS)                        # 第二批开始，先等 60 秒
+        batch = texts[i:i + BATCH_SIZE]
+        vectors.extend(embeddings.embed_documents(batch))   # ← 只算，不碰 db
+
+    # 3. 全部算完了，一次存进去，再存到硬盘
+    db.add_embeddings(list(zip(texts, vectors)), metadatas=metadatas)   # ← 循环外面才存
+    db.save_local("index")
+    return len(chunks)
 
 if __name__ == "__main__":
     results = search("ReAct 是怎么把推理和行动结合起来的？")
