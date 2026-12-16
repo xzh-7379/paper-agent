@@ -1,0 +1,758 @@
+[
+  {
+    "id": "r01",
+    "type": "route",
+    "user_input": "Toolformer 的训练数据是怎么造出来的？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r02",
+    "type": "route",
+    "user_input": "What are the limitations of Reflexion?",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "Reflexion"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r03",
+    "type": "route",
+    "user_input": "Generative Agents 里的角色是怎么做计划的？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r04",
+    "type": "route",
+    "user_input": "CRAG 的实验用了哪些数据集？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "CRAG"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r05",
+    "type": "route",
+    "user_input": "LoRA 微调为什么省显存？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r06",
+    "type": "route",
+    "user_input": "台北有什么好吃的？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r07",
+    "type": "route",
+    "user_input": "What is the difference between DPO and RLHF?",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r08",
+    "type": "route",
+    "user_input": "用几句话介绍一下 Toolformer 这篇论文",
+    "summary": "",
+    "history": [],
+    "intent": "summarize",
+    "papers": [
+      "Toolformer"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r09",
+    "type": "route",
+    "user_input": "Give me a summary of the Self-RAG paper.",
+    "summary": "",
+    "history": [],
+    "intent": "summarize",
+    "papers": [
+      "Self-RAG"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r10",
+    "type": "route",
+    "user_input": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks 这篇讲了什么？",
+    "summary": "",
+    "history": [],
+    "intent": "summarize",
+    "papers": [
+      "RAG"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r11",
+    "type": "route",
+    "user_input": "把 CRAG 和 Self-RAG 两篇都概括一下",
+    "summary": "",
+    "history": [],
+    "intent": "summarize",
+    "papers": [
+      "CRAG",
+      "Self-RAG"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r12",
+    "type": "route",
+    "user_input": "总结一下 LoRA 这篇论文",
+    "summary": "",
+    "history": [],
+    "intent": "summarize",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r13",
+    "type": "route",
+    "user_input": "列一下你现在收录的论文",
+    "summary": "",
+    "history": [],
+    "intent": "manage",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r14",
+    "type": "route",
+    "user_input": "去 arXiv 查一下有没有讲多智能体协作的新论文",
+    "summary": "",
+    "history": [],
+    "intent": "manage",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r15",
+    "type": "route",
+    "user_input": "把 2310.08560 这篇加进论文库",
+    "summary": "",
+    "history": [],
+    "intent": "manage",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r16",
+    "type": "route",
+    "user_input": "Can you add the LoRA paper to my library?",
+    "summary": "",
+    "history": [],
+    "intent": "manage",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r17",
+    "type": "route",
+    "user_input": "把 Toolformer 从库里删掉",
+    "summary": "",
+    "history": [],
+    "intent": "manage",
+    "papers": [
+      "Toolformer"
+    ],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r18",
+    "type": "route",
+    "user_input": "嗨，在吗",
+    "summary": "",
+    "history": [],
+    "intent": "chat",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r19",
+    "type": "route",
+    "user_input": "你都有哪些功能？",
+    "summary": "",
+    "history": [],
+    "intent": "chat",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r20",
+    "type": "route",
+    "user_input": "今天先到这里，拜拜",
+    "summary": "",
+    "history": [],
+    "intent": "chat",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "r21",
+    "type": "route",
+    "user_input": "辛苦啦，讲得很清楚",
+    "summary": "",
+    "history": [],
+    "intent": "chat",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "f01",
+    "type": "followup",
+    "user_input": "它一共能用哪几种工具？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Toolformer 怎么判断一个 API 调用值得保留？"
+      },
+      {
+        "role": "assistant",
+        "text": "比较插入 API 调用前后的损失，损失下降得足够多才保留 [Toolformer, 第3页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "must": [
+      "Toolformer"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f02",
+    "type": "followup",
+    "user_input": "那这几个因素具体是怎么算分的？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Generative Agents 检索记忆时看哪几个因素？"
+      },
+      {
+        "role": "assistant",
+        "text": "看三个因素：新近程度、重要性、相关性 [GenerativeAgents, 第9页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "must": [
+      "Generative Agents|GenerativeAgents"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f03",
+    "type": "followup",
+    "user_input": "那它和 ReAct 有什么不同？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Reflexion 的智能体是怎么从失败中学习的？"
+      },
+      {
+        "role": "assistant",
+        "text": "把失败的反馈写成一段文字反思，存进记忆，下次尝试时参考 [Reflexion, 第2页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "ReAct"
+    ],
+    "must": [
+      "Reflexion",
+      "ReAct"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f04",
+    "type": "followup",
+    "user_input": "帮我把这篇论文总结一下",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Tree of Thoughts 用了哪些搜索算法？"
+      },
+      {
+        "role": "assistant",
+        "text": "用了广度优先搜索（BFS）和深度优先搜索（DFS）[ToT, 第4页]。"
+      },
+      {
+        "role": "user",
+        "text": "辛苦了"
+      },
+      {
+        "role": "assistant",
+        "text": "不客气，还有想问的可以继续。"
+      }
+    ],
+    "intent": "summarize",
+    "papers": [
+      "ToT"
+    ],
+    "must": [
+      "Tree of Thoughts|ToT"
+    ],
+    "answerable": null
+  },
+  {
+    "id": "f05",
+    "type": "followup",
+    "user_input": "它每次回答都要检索吗？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "CRAG 的检索评估器是做什么的？"
+      },
+      {
+        "role": "assistant",
+        "text": "判断检索回来的文档和问题相不相关，再决定下一步怎么做 [CRAG, 第4页]。"
+      },
+      {
+        "role": "user",
+        "text": "Self-RAG 里的反思 token 是干什么用的？"
+      },
+      {
+        "role": "assistant",
+        "text": "让模型自己判断要不要检索、资料相不相关、回答有没有依据 [Self-RAG, 第4页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "Self-RAG"
+    ],
+    "must": [
+      "Self-RAG"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f06",
+    "type": "followup",
+    "user_input": "它和 Generative Agents 的记忆机制有什么区别？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "MemGPT 是怎么管理长期记忆的？"
+      },
+      {
+        "role": "assistant",
+        "text": "论文库里没有找到相关内容。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "must": [
+      "MemGPT",
+      "Generative Agents|GenerativeAgents"
+    ],
+    "answerable": false
+  },
+  {
+    "id": "f07",
+    "type": "followup",
+    "user_input": "刚才那个问题能再讲详细点吗？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "RAG 里的非参数化记忆指什么？"
+      },
+      {
+        "role": "assistant",
+        "text": "指维基百科的稠密向量索引，由检索器去查 [RAG, 第1页]。"
+      },
+      {
+        "role": "user",
+        "text": "在吗"
+      },
+      {
+        "role": "assistant",
+        "text": "在的，想了解哪篇论文？"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "must": [
+      "RAG",
+      "非参数化"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f08",
+    "type": "followup",
+    "user_input": "把这个回答存成笔记",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Reflexion 的智能体是怎么从失败中学习的？"
+      },
+      {
+        "role": "assistant",
+        "text": "把失败的反馈写成一段文字反思，存进记忆，下次尝试时参考 [Reflexion, 第2页]。"
+      }
+    ],
+    "intent": "manage",
+    "papers": [
+      "Reflexion"
+    ],
+    "must": [
+      "Reflexion"
+    ],
+    "answerable": null
+  },
+  {
+    "id": "f09",
+    "type": "followup",
+    "user_input": "帮我总结一下 CRAG",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "思维链提示是什么？"
+      },
+      {
+        "role": "assistant",
+        "text": "在提示里给出一步一步的中间推理过程，让模型照着推理 [CoT, 第2页]。"
+      }
+    ],
+    "intent": "summarize",
+    "papers": [
+      "CRAG"
+    ],
+    "must": [
+      "CRAG"
+    ],
+    "answerable": null
+  },
+  {
+    "id": "f10",
+    "type": "followup",
+    "user_input": "显卡驱动怎么更新？",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "ReAct 是怎么把推理和行动结合起来的？"
+      },
+      {
+        "role": "assistant",
+        "text": "让模型交替生成推理和动作，动作拿到的结果再用来继续推理 [ReAct, 第2页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [],
+    "must": [
+      "显卡驱动"
+    ],
+    "answerable": false
+  },
+  {
+    "id": "f11",
+    "type": "followup",
+    "user_input": "好的，明白了",
+    "summary": "",
+    "history": [
+      {
+        "role": "user",
+        "text": "Toolformer 怎么判断一个 API 调用值得保留？"
+      },
+      {
+        "role": "assistant",
+        "text": "比较插入 API 调用前后的损失，损失下降得足够多才保留 [Toolformer, 第3页]。"
+      }
+    ],
+    "intent": "chat",
+    "papers": [],
+    "must": [],
+    "answerable": null
+  },
+  {
+    "id": "f12",
+    "type": "followup",
+    "user_input": "把我最开始问的那篇论文总结一下",
+    "summary": "用户先问了 Reflexion 的智能体怎么从失败中学习，助手回答是把反馈写成文字反思存进记忆；接着问了 MemGPT 怎么管理长期记忆，论文库里没有找到。",
+    "history": [
+      {
+        "role": "user",
+        "text": "思维链提示是什么？"
+      },
+      {
+        "role": "assistant",
+        "text": "在提示里给出一步一步的中间推理过程，让模型照着推理 [CoT, 第2页]。"
+      },
+      {
+        "role": "user",
+        "text": "辛苦了"
+      },
+      {
+        "role": "assistant",
+        "text": "不客气，还有想问的可以继续。"
+      }
+    ],
+    "intent": "summarize",
+    "papers": [
+      "Reflexion"
+    ],
+    "must": [
+      "Reflexion"
+    ],
+    "answerable": null
+  },
+  {
+    "id": "f13",
+    "type": "followup",
+    "user_input": "这篇论文的主要内容是什么？",
+    "summary": "用户问了 Toolformer 怎么判断 API 调用值得保留，助手回答是比较插入调用前后的损失。",
+    "history": [
+      {
+        "role": "user",
+        "text": "RAG 里的非参数化记忆指什么？"
+      },
+      {
+        "role": "assistant",
+        "text": "指维基百科的稠密向量索引，由检索器去查 [RAG, 第1页]。"
+      }
+    ],
+    "intent": "summarize",
+    "papers": [
+      "RAG"
+    ],
+    "must": [
+      "RAG"
+    ],
+    "answerable": null
+  },
+  {
+    "id": "f14",
+    "type": "followup",
+    "user_input": "它在哪些任务上做了实验？",
+    "summary": "用户问了 ReAct 是怎么把推理和行动结合起来的，助手回答是让模型交替生成推理和动作。",
+    "history": [
+      {
+        "role": "user",
+        "text": "在吗"
+      },
+      {
+        "role": "assistant",
+        "text": "在的，想了解哪篇论文？"
+      },
+      {
+        "role": "user",
+        "text": "辛苦了"
+      },
+      {
+        "role": "assistant",
+        "text": "不客气，还有想问的可以继续。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "ReAct"
+    ],
+    "must": [
+      "ReAct"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f15",
+    "type": "followup",
+    "user_input": "它和最开始问的那篇有什么区别？",
+    "summary": "用户先问了 CRAG 的检索评估器是做什么的，助手回答是判断文档和问题相不相关；接着问了 Toolformer 怎么判断 API 调用值得保留，助手回答是比较插入调用前后的损失。",
+    "history": [
+      {
+        "role": "user",
+        "text": "Self-RAG 里的反思 token 是干什么用的？"
+      },
+      {
+        "role": "assistant",
+        "text": "让模型自己判断要不要检索、资料相不相关、回答有没有依据 [Self-RAG, 第4页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "CRAG"
+    ],
+    "must": [
+      "Self-RAG",
+      "CRAG"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "f16",
+    "type": "followup",
+    "user_input": "最开始问的那个问题，现在能回答了吗？",
+    "summary": "用户先问了 MemGPT 怎么管理长期记忆，论文库里没有找到；接着问了 Tree of Thoughts 用了哪些搜索算法，助手回答是 BFS 和 DFS。",
+    "history": [
+      {
+        "role": "user",
+        "text": "ReAct 是怎么把推理和行动结合起来的？"
+      },
+      {
+        "role": "assistant",
+        "text": "让模型交替生成推理和动作，动作拿到的结果再用来继续推理 [ReAct, 第2页]。"
+      }
+    ],
+    "intent": "ask",
+    "papers": [],
+    "must": [
+      "MemGPT"
+    ],
+    "answerable": false
+  },
+  {
+    "id": "c01",
+    "type": "compare",
+    "user_input": "ReAct 和 Toolformer 在使用工具上有什么不同？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "ReAct",
+      "Toolformer"
+    ],
+    "must": [],
+    "answerable": true
+  },
+  {
+    "id": "c02",
+    "type": "compare",
+    "user_input": "How does Self-RAG differ from the original RAG?",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "RAG"
+    ],
+    "must": [],
+    "answerable": true
+  },
+  {
+    "id": "c03",
+    "type": "compare",
+    "user_input": "思维链和思维树有什么区别？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "CoT",
+      "ToT"
+    ],
+    "must": [],
+    "answerable": true
+  },
+  {
+    "id": "c04",
+    "type": "compare",
+    "user_input": "Reflexion 和 Generative Agents 都有记忆，它们的记忆有什么不一样？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "GenerativeAgents"
+    ],
+    "must": [],
+    "answerable": true
+  },
+  {
+    "id": "c05",
+    "type": "compare",
+    "user_input": "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "RAG",
+      "Self-RAG",
+      "CRAG"
+    ],
+    "must": [],
+    "answerable": true
+  },
+  {
+    "id": "c06",
+    "type": "compare",
+    "user_input": "RAG 和 HyDE 的检索方式有什么区别？",
+    "summary": "",
+    "history": [],
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "must": [],
+    "answerable": false
+  }
+]

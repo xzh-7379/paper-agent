@@ -1,0 +1,396 @@
+[
+  {
+    "id": "f01",
+    "queries": [
+      "它一共能用哪几种工具？"
+    ],
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 16,
+        "score": 0.5431513786315918
+      },
+      {
+        "paper": "Toolformer",
+        "page": 4,
+        "score": 0.5484859347343445
+      },
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.6010855436325073
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f02",
+    "queries": [
+      "那这几个因素具体是怎么算分的？"
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 6,
+        "score": 0.6038948893547058
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 19,
+        "score": 0.6315904259681702
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.6433785557746887
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f03",
+    "queries": [
+      "那它和 ReAct 有什么不同？",
+      "comparison between ReAct and other language model agent methods",
+      "differences between alternative language model agents and ReAct"
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.35717567801475525
+      },
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.36078861355781555
+      },
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.414252370595932
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f05",
+    "queries": [
+      "它每次回答都要检索吗？"
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 26,
+        "score": 0.5227749347686768
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 4,
+        "score": 0.5286118388175964
+      },
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.5304782390594482
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f06",
+    "queries": [
+      "它和 Generative Agents 的记忆机制有什么区别？",
+      "comparison of memory mechanism with generative agents",
+      "differences in memory architecture compared to generative agents"
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.40152475237846375
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 14,
+        "score": 0.4158214032649994
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 2,
+        "score": 0.4163539409637451
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f07",
+    "queries": [
+      "刚才那个问题能再讲详细点吗？"
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 2,
+        "score": 0.6555363535881042
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.6608626842498779
+      },
+      {
+        "paper": "CoT",
+        "page": 19,
+        "score": 0.662114143371582
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f10",
+    "queries": [
+      "显卡驱动怎么更新？"
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 15,
+        "score": 0.7894173264503479
+      },
+      {
+        "paper": "ReAct",
+        "page": 14,
+        "score": 0.8029192686080933
+      },
+      {
+        "paper": "ReAct",
+        "page": 15,
+        "score": 0.8047126531600952
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f14",
+    "queries": [
+      "它在哪些任务上做了实验？"
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4954688847064972
+      },
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4965653419494629
+      },
+      {
+        "paper": "CRAG",
+        "page": 15,
+        "score": 0.49703818559646606
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f15",
+    "queries": [
+      "它和最开始问的那篇有什么区别？",
+      "comparison between two research studies"
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 15,
+        "score": 0.6682673692703247
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 14,
+        "score": 0.6905378103256226
+      },
+      {
+        "paper": "CoT",
+        "page": 15,
+        "score": 0.6928871273994446
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f16",
+    "queries": [
+      "最开始问的那个问题，现在能回答了吗？"
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.6611657738685608
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.6648200154304504
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.6668171882629395
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "c01",
+    "queries": [
+      "ReAct 和 Toolformer 在使用工具上有什么不同？",
+      "comparison of tool use methods between ReAct and Toolformer",
+      "contrasting tool utilization strategies in ReAct and Toolformer"
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 8,
+        "score": 0.4372079372406006
+      },
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.44714683294296265
+      },
+      {
+        "paper": "ReAct",
+        "page": 2,
+        "score": 0.4530316889286041
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "c02",
+    "queries": [
+      "How does Self-RAG differ from the original RAG?"
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 15,
+        "score": 0.43541914224624634
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.4735163152217865
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.48040926456451416
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c03",
+    "queries": [
+      "思维链和思维树有什么区别？"
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.530838131904602
+      },
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.5356444120407104
+      },
+      {
+        "paper": "ToT",
+        "page": 9,
+        "score": 0.551725447177887
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c04",
+    "queries": [
+      "Reflexion 和 Generative Agents 都有记忆，它们的记忆有什么不一样？"
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4429239332675934
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 15,
+        "score": 0.45843467116355896
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.4590151906013489
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c05",
+    "queries": [
+      "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式",
+      "comparison of retrieval processing in RAG Self-RAG and Corrective Retrieval-Augmented Generation"
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 10,
+        "score": 0.3792247772216797
+      },
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.38499730825424194
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 3,
+        "score": 0.38533473014831543
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c06",
+    "queries": [
+      "RAG 和 HyDE 的检索方式有什么区别？",
+      "retrieval mechanisms comparison between retrieval-augmented generation and hypothetical document embeddings",
+      "retrieval approach differences between retrieval-augmented generation and hypothetical document embeddings"
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.4348304867744446
+      },
+      {
+        "paper": "RAG",
+        "page": 2,
+        "score": 0.4352160692214966
+      },
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.4427562355995178
+      }
+    ],
+    "decision": "no_answer"
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "r01": {
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "Toolformer 的训练数据是怎么造出来的？"
+  },
+  "r02": {
+    "intent": "ask",
+    "papers": [
+      "Reflexion"
+    ],
+    "question": "What are the limitations of Reflexion?"
+  },
+  "r03": {
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "Generative Agents 里的角色是怎么做计划的？"
+  },
+  "r04": {
+    "intent": "ask",
+    "papers": [
+      "CRAG"
+    ],
+    "question": "CRAG 的实验用了哪些数据集？"
+  },
+  "r05": {
+    "intent": "ask",
+    "papers": [],
+    "question": "LoRA 微调为什么省显存？"
+  },
+  "r06": {
+    "intent": "ask",
+    "papers": [],
+    "question": "台北有什么好吃的？"
+  },
+  "r07": {
+    "intent": "ask",
+    "papers": [],
+    "question": "What is the difference between DPO and RLHF?"
+  },
+  "r08": {
+    "intent": "summarize",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "用几句话介绍一下 Toolformer 这篇论文"
+  },
+  "r09": {
+    "intent": "summarize",
+    "papers": [
+      "Self-RAG"
+    ],
+    "question": "Give me a summary of the Self-RAG paper."
+  },
+  "r10": {
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks 这篇讲了什么？"
+  },
+  "r11": {
+    "intent": "summarize",
+    "papers": [
+      "CRAG",
+      "Self-RAG"
+    ],
+    "question": "把 CRAG 和 Self-RAG 两篇都概括一下"
+  },
+  "r12": {
+    "intent": "summarize",
+    "papers": [],
+    "question": "总结一下 LoRA 这篇论文"
+  },
+  "r13": {
+    "intent": "manage",
+    "papers": [],
+    "question": "列一下你现在收录的论文"
+  },
+  "r14": {
+    "intent": "manage",
+    "papers": [],
+    "question": "去 arXiv 查一下有没有讲多智能体协作的新论文"
+  },
+  "r15": {
+    "intent": "manage",
+    "papers": [],
+    "question": "把 2310.08560 这篇加进论文库"
+  },
+  "r16": {
+    "intent": "manage",
+    "papers": [],
+    "question": "Can you add the LoRA paper to my library?"
+  },
+  "r17": {
+    "intent": "manage",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "把 Toolformer 从库里删掉"
+  },
+  "r18": {
+    "intent": "chat",
+    "papers": [],
+    "question": "嗨，在吗"
+  },
+  "r19": {
+    "intent": "chat",
+    "papers": [],
+    "question": "你都有哪些功能？"
+  },
+  "r20": {
+    "intent": "chat",
+    "papers": [],
+    "question": "今天先到这里，拜拜"
+  },
+  "r21": {
+    "intent": "chat",
+    "papers": [],
+    "question": "辛苦啦，讲得很清楚"
+  },
+  "f01": {
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "Toolformer 一共能用哪几种工具？"
+  },
+  "f02": {
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "Generative Agents 检索记忆时的新近程度、重要性、相关性这几个因素具体是怎么算分的？"
+  },
+  "f03": {
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "ReAct"
+    ],
+    "question": "Reflexion 和 ReAct 有什么不同？"
+  },
+  "f04": {
+    "intent": "summarize",
+    "papers": [
+      "ToT"
+    ],
+    "question": "帮我把 Tree of Thoughts 这篇论文总结一下"
+  },
+  "f05": {
+    "intent": "ask",
+    "papers": [
+      "Self-RAG"
+    ],
+    "question": "Self-RAG 每次回答都要检索吗？"
+  },
+  "f06": {
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "MemGPT 和 Generative Agents 的记忆机制有什么区别？"
+  },
+  "f07": {
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG 里的非参数化记忆指什么能再讲详细点吗？"
+  },
+  "f08": {
+    "intent": "manage",
+    "papers": [
+      "Reflexion"
+    ],
+    "question": "把助手关于 Reflexion 智能体怎么从失败中学习的回答存成笔记"
+  },
+  "f09": {
+    "intent": "summarize",
+    "papers": [
+      "CRAG"
+    ],
+    "question": "帮我总结一下 CRAG"
+  },
+  "f10": {
+    "intent": "ask",
+    "papers": [],
+    "question": "显卡驱动怎么更新？"
+  },
+  "f11": {
+    "intent": "chat",
+    "papers": [],
+    "question": "好的，明白了"
+  },
+  "f12": {
+    "intent": "summarize",
+    "papers": [
+      "Reflexion"
+    ],
+    "question": "把 Reflexion 论文总结一下"
+  },
+  "f13": {
+    "intent": "summarize",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG 的主要内容是什么？"
+  },
+  "f14": {
+    "intent": "ask",
+    "papers": [
+      "ReAct"
+    ],
+    "question": "ReAct 在哪些任务上做了实验？"
+  },
+  "f15": {
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "CRAG"
+    ],
+    "question": "Self-RAG 和 CRAG 有什么区别？"
+  },
+  "f16": {
+    "intent": "ask",
+    "papers": [],
+    "question": "MemGPT 怎么管理长期记忆，现在能回答了吗？"
+  },
+  "c01": {
+    "intent": "ask",
+    "papers": [
+      "ReAct",
+      "Toolformer"
+    ],
+    "question": "ReAct 和 Toolformer 在使用工具上有什么不同？"
+  },
+  "c02": {
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "RAG"
+    ],
+    "question": "How does Self-RAG differ from the original RAG?"
+  },
+  "c03": {
+    "intent": "ask",
+    "papers": [
+      "CoT",
+      "ToT"
+    ],
+    "question": "思维链和思维树有什么区别？"
+  },
+  "c04": {
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "GenerativeAgents"
+    ],
+    "question": "Reflexion 和 GenerativeAgents 都有记忆，它们的记忆有什么不一样？"
+  },
+  "c05": {
+    "intent": "ask",
+    "papers": [
+      "RAG",
+      "Self-RAG",
+      "CRAG"
+    ],
+    "question": "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式"
+  },
+  "c06": {
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG 和 HyDE 的检索方式有什么区别？"
+  }
+}

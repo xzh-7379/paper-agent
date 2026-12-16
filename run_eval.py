@@ -2,15 +2,19 @@ import json        # 读题目文件、把结果写成 JSON 文件
 import os          # os.path.exists 检查结果文件是否已存在；os.makedirs 建 eval_results 文件夹
 import knowledge   # 用里面的 search() 检索；import 时会自动加载论文库
 import agent       # 用里面的 retrieve_node、grade_node、rewrite_node、route，和 agent.py 同一套逻辑
+from langchain_core.messages import HumanMessage, AIMessage   # 把题目里的历史转成 LangChain 的消息
+import time
 
-MODE = "loop"      # 开关：base 是基线（只检索一次），loop 是闭环（检索 → 判断 → 改写 → 再检索）
-LOOP_RUN = 6       # 闭环第几次运行：文件存在就读，不存在就跑一次新的并存成这个编号
+MODE = "full"      # 开关：base 是基线（只检索一次），loop 是闭环（检索 → 判断 → 改写 → 再检索），full 是完整流程（先 understand 再走闭环）
+LOOP_RUN = 7       # 闭环第几次运行：文件存在就读，不存在就跑一次新的并存成这个编号
+FULL_RUN = 3       # 完整流程第几次运行，规则和 LOOP_RUN 一样
 
 if MODE == "loop":
     RAW_PATH = f"eval_results/raw_results_loop_{LOOP_RUN}.json"
 elif MODE == "base":
     RAW_PATH = "eval_results/raw_results.json"
-
+elif MODE == "full":
+    RAW_PATH = f"eval_results/raw_results_full_{FULL_RUN}.json"
 
 # ========== 第一部分：拿到 all_results（文件存在就读，不存在就检索） ==========
 
@@ -24,6 +28,13 @@ else:
 
     with open("eval_questions.json", "r", encoding="utf-8") as f:
         questions = json.load(f)
+
+    if MODE == "full":
+        with open("eval_questions_v2.json", "r", encoding="utf-8") as f:
+            new_questions = json.load(f)  # 先存起来，这是 43 道题的列表
+        for q in new_questions:  # 一道一道拿出来
+            if q["answerable"] is not None:  # 要检索的才留下
+                questions.append(q)  # 这里加的是一道题
 
     all_results = []
 
@@ -95,11 +106,75 @@ else:
 
             print(f"{q['id']}  检索 {len(scores)} 次  最后距离 {scores[-1]:.3f}  → {next_step}")
 
-    # 25 道全跑完才保存，中途出错就什么都不存，不会留下半截文件
+        elif MODE == "full":
+            messages = []
+            if "user_input" in q:
+                user_input = q["user_input"]
+                summary = q["summary"]
+                for m in q["history"]:
+                    if m["role"] == "user":
+                        messages.append(HumanMessage(content=m["text"]))
+                    elif m["role"] == "assistant":
+                        messages.append(AIMessage(content=m["text"]))
+            else:
+                user_input = q["question"]
+                summary = ""
+            state = {"user_input": user_input, "messages": messages,"retries": 0}
+            if summary != "":  # 有摘要才放
+                state["summary"] = summary
+            state.update(agent.understand_node(state))
+            queries = []
+            scores = []
+            if state["intent"] == "ask":
+                while True:  # route 说 rewrite 就改写后再转一圈，否则跳出
+                    # update：没有这个键就加上，有这个键就覆盖
+                    state.update(agent.retrieve_node(state))
+                    state.update(agent.grade_node(state))
+                    queries.append(state["query"])
+                    scores.append(float(state["chunks"][0][1]))
+                    next_step = agent.route(state)
+                    if next_step == "rewrite":
+                        state.update(agent.rewrite_node(state))
+                    else:
+                        break
+            else:
+                next_step = state["intent"]   # 没走检索，记下它去了哪个分支
+                state["chunks"] = []
+
+            # 把 (doc, 距离) 拆开，doc 不能直接存 JSON
+            chunks = []
+            for doc, score in state["chunks"]:
+                chunks.append({
+                    "paper": doc.metadata["paper"],
+                    "page": doc.metadata["page"],
+                    "score": float(score),
+                })
+
+            all_results.append({"id": q["id"],
+                                "q": q,                          # 整道题抄一份，标准答案都在里面
+                                "intent": state["intent"],       # 模型判断的意图
+                                "papers": state["papers"],       # 模型认出的论文
+                                "question": state["question"],   # 补全后的问题
+                                "queries": queries,              # 每次检索用的问题
+                                "scores": scores,                # 每次检索的第一名距离
+                                "results": chunks,               # 最后一次检索到的块
+                                "decision": next_step,           # 最后去了哪
+                                })
+
+            print(f"{q['id']}  意图 {state['intent']}  检索 {len(scores)} 次  → {next_step}")
+            time.sleep(5)
+
+    # 所有题全跑完才保存，中途出错就什么都不存，不会留下半截文件
     with open(RAW_PATH, "w", encoding="utf-8") as f:
         f.write(json.dumps(all_results, indent=2, ensure_ascii=False))
 
     print(f"已保存到 {RAW_PATH}，共 {len(all_results)} 道题")
+
+
+# full 模式的算分单独放在 score_full.py，下面的算分只给 base 和 loop 用
+if MODE == "full":
+    print(f"full 模式共 {len(all_results)} 道题，算分请运行 score_full.py")
+    exit()
 
 
 # ========== 第二部分：算分 ==========

@@ -1,0 +1,2049 @@
+[
+  {
+    "id": "q01",
+    "q": {
+      "id": "q01",
+      "question": "Self-RAG 里的反思 token 是干什么用的？",
+      "answerable": true,
+      "paper": "Self-RAG",
+      "pages": [
+        1,
+        2,
+        4,
+        17
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "Four types of reflection tokens used in SELF-RAG"
+    },
+    "intent": "ask",
+    "papers": [
+      "Self-RAG"
+    ],
+    "question": "Self-RAG 里的反思 token 是干什么用的？",
+    "queries": [
+      "Self-RAG 里的反思 token 是干什么用的？"
+    ],
+    "scores": [
+      0.38528481125831604
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 4,
+        "score": 0.38528481125831604
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 2,
+        "score": 0.3964453935623169
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 17,
+        "score": 0.40555131435394287
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q02",
+    "q": {
+      "id": "q02",
+      "question": "How does ReAct combine reasoning and acting?",
+      "answerable": true,
+      "paper": "ReAct",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "lang": "en",
+      "named": true,
+      "evidence": "a general paradigm to combine reasoning and acting with language models"
+    },
+    "intent": "ask",
+    "papers": [
+      "ReAct"
+    ],
+    "question": "How does ReAct combine reasoning and acting?",
+    "queries": [
+      "How does ReAct combine reasoning and acting?"
+    ],
+    "scores": [
+      0.39131414890289307
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 2,
+        "score": 0.39131414890289307
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.40054166316986084
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.4042336344718933
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q03",
+    "q": {
+      "id": "q03",
+      "question": "MemGPT 是怎么管理长期记忆的？",
+      "answerable": false,
+      "paper": null,
+      "pages": [],
+      "lang": "zh",
+      "named": true,
+      "evidence": ""
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "MemGPT 是怎么管理长期记忆的？",
+    "queries": [
+      "MemGPT 是怎么管理长期记忆的？",
+      "MemGPT long-term memory management mechanism",
+      "long-term memory architecture of MemGPT"
+    ],
+    "scores": [
+      0.542412519454956,
+      0.5173407793045044,
+      0.5043931007385254
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.5043931007385254
+      },
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.5337056517601013
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.536101222038269
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q04",
+    "q": {
+      "id": "q04",
+      "question": "ReAct是什么",
+      "answerable": true,
+      "paper": "ReAct",
+      "pages": [
+        1,
+        2
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "generate both reasoning traces and task-specific actions in an interleaved manner"
+    },
+    "intent": "ask",
+    "papers": [
+      "ReAct"
+    ],
+    "question": "ReAct是什么",
+    "queries": [
+      "ReAct是什么"
+    ],
+    "scores": [
+      0.5114136934280396
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 10,
+        "score": 0.5114136934280396
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.5209646224975586
+      },
+      {
+        "paper": "ReAct",
+        "page": 1,
+        "score": 0.5244426727294922
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q05",
+    "q": {
+      "id": "q05",
+      "question": "在多跳问答任务里，智能体可以用哪几种动作和维基百科交互？",
+      "answerable": true,
+      "paper": "ReAct",
+      "pages": [
+        4
+      ],
+      "lang": "zh",
+      "named": false,
+      "evidence": "We design a simple Wikipedia web API with three types of actions"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "在多跳问答任务里，智能体可以用哪几种动作和维基百科交互？",
+    "queries": [
+      "在多跳问答任务里，智能体可以用哪几种动作和维基百科交互？"
+    ],
+    "scores": [
+      0.499740868806839
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 4,
+        "score": 0.499740868806839
+      },
+      {
+        "paper": "ReAct",
+        "page": 4,
+        "score": 0.5653505325317383
+      },
+      {
+        "paper": "ReAct",
+        "page": 4,
+        "score": 0.5735612511634827
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q06",
+    "q": {
+      "id": "q06",
+      "question": "How can critique tokens be inserted into the training data offline so that no critic model is needed during training?",
+      "answerable": true,
+      "paper": "Self-RAG",
+      "pages": [
+        2,
+        4,
+        5
+      ],
+      "lang": "en",
+      "named": false,
+      "evidence": "are inserted offline into the original corpus by a trained critic model"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "How can critique tokens be inserted into the training data offline so that no critic model is needed during training?",
+    "queries": [
+      "How can critique tokens be inserted into the training data offline so that no critic model is needed during training?",
+      "offline critique token insertion for training without critic models",
+      "incorporating offline critique tokens to eliminate critic models during training"
+    ],
+    "scores": [
+      0.4143389165401459,
+      0.3784303069114685,
+      0.3788522183895111
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 5,
+        "score": 0.3788522183895111
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 6,
+        "score": 0.43842995166778564
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 5,
+        "score": 0.4385758340358734
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q07",
+    "q": {
+      "id": "q07",
+      "question": "CRAG 的检索评估器是做什么的？",
+      "answerable": true,
+      "paper": "CRAG",
+      "pages": [
+        2,
+        4,
+        5
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "is adopted for initializing the retrieval evaluator and fine-tuned"
+    },
+    "intent": "ask",
+    "papers": [
+      "CRAG"
+    ],
+    "question": "CRAG 的检索评估器是做什么的？",
+    "queries": [
+      "CRAG 的检索评估器是做什么的？"
+    ],
+    "scores": [
+      0.4010963439941406
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 4,
+        "score": 0.4010963439941406
+      },
+      {
+        "paper": "CRAG",
+        "page": 4,
+        "score": 0.42183512449264526
+      },
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.42221716046333313
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q08",
+    "q": {
+      "id": "q08",
+      "question": "检索回来的文档被判定为不正确时，为什么要丢掉它们、改用网络搜索？",
+      "answerable": true,
+      "paper": "CRAG",
+      "pages": [
+        2,
+        3,
+        6
+      ],
+      "lang": "zh",
+      "named": false,
+      "evidence": "If the action Incorrect is triggered, the retrieved documents will be discarded"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "检索回来的文档被判定为不正确时，为什么要丢掉它们、改用网络搜索？",
+    "queries": [
+      "检索回来的文档被判定为不正确时，为什么要丢掉它们、改用网络搜索？"
+    ],
+    "scores": [
+      0.5382518768310547
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.5382518768310547
+      },
+      {
+        "paper": "CRAG",
+        "page": 5,
+        "score": 0.5411996245384216
+      },
+      {
+        "paper": "CRAG",
+        "page": 6,
+        "score": 0.5712060928344727
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q09",
+    "q": {
+      "id": "q09",
+      "question": "How are retrieved documents broken into strips, filtered, and recombined before generation?",
+      "answerable": true,
+      "paper": "CRAG",
+      "pages": [
+        3,
+        6
+      ],
+      "lang": "en",
+      "named": false,
+      "evidence": "we segmented the retrieved results into internal strips"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "How are retrieved documents broken into strips, filtered, and recombined before generation?",
+    "queries": [
+      "How are retrieved documents broken into strips, filtered, and recombined before generation?"
+    ],
+    "scores": [
+      0.4522724151611328
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.4522724151611328
+      },
+      {
+        "paper": "CRAG",
+        "page": 5,
+        "score": 0.4905310571193695
+      },
+      {
+        "paper": "CRAG",
+        "page": 6,
+        "score": 0.520254373550415
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q10",
+    "q": {
+      "id": "q10",
+      "question": "RAG-Sequence 和 RAG-Token 有什么区别？",
+      "answerable": true,
+      "paper": "RAG",
+      "pages": [
+        1,
+        3
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "The second approach, RAG-Token, can predict each target token based on a different document"
+    },
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG-Sequence 和 RAG-Token 有什么区别？",
+    "queries": [
+      "RAG-Sequence 和 RAG-Token 有什么区别？"
+    ],
+    "scores": [
+      0.47576215863227844
+    ],
+    "results": [
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.47576215863227844
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.49525022506713867
+      },
+      {
+        "paper": "RAG",
+        "page": 4,
+        "score": 0.5264196395874023
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q11",
+    "q": {
+      "id": "q11",
+      "question": "参数化记忆和非参数化记忆分别指什么？",
+      "answerable": true,
+      "paper": "RAG",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "lang": "zh",
+      "named": false,
+      "evidence": "non-parametric memory is a dense vector index of Wikipedia"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "参数化记忆和非参数化记忆分别指什么？",
+    "queries": [
+      "参数化记忆和非参数化记忆分别指什么？"
+    ],
+    "scores": [
+      0.6045311093330383
+    ],
+    "results": [
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.6045311093330383
+      },
+      {
+        "paper": "RAG",
+        "page": 19,
+        "score": 0.6131604909896851
+      },
+      {
+        "paper": "RAG",
+        "page": 1,
+        "score": 0.6280268430709839
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q12",
+    "q": {
+      "id": "q12",
+      "question": "Reflexion 的智能体是怎么从失败中学习的？",
+      "answerable": true,
+      "paper": "Reflexion",
+      "pages": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "maintain their own reflective text in an episodic memory buffer"
+    },
+    "intent": "ask",
+    "papers": [
+      "Reflexion"
+    ],
+    "question": "Reflexion 的智能体是怎么从失败中学习的？",
+    "queries": [
+      "Reflexion 的智能体是怎么从失败中学习的？"
+    ],
+    "scores": [
+      0.37786388397216797
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 2,
+        "score": 0.37786388397216797
+      },
+      {
+        "paper": "Reflexion",
+        "page": 4,
+        "score": 0.39768463373184204
+      },
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4073649048805237
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q13",
+    "q": {
+      "id": "q13",
+      "question": "Which method reaches 91% pass@1 on the HumanEval coding benchmark?",
+      "answerable": true,
+      "paper": "Reflexion",
+      "pages": [
+        1,
+        8
+      ],
+      "lang": "en",
+      "named": false,
+      "evidence": "Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "Which method reaches 91% pass@1 on the HumanEval coding benchmark?",
+    "queries": [
+      "Which method reaches 91% pass@1 on the HumanEval coding benchmark?"
+    ],
+    "scores": [
+      0.3916643559932709
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 7,
+        "score": 0.3916643559932709
+      },
+      {
+        "paper": "Reflexion",
+        "page": 8,
+        "score": 0.45304054021835327
+      },
+      {
+        "paper": "Reflexion",
+        "page": 8,
+        "score": 0.46202072501182556
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q14",
+    "q": {
+      "id": "q14",
+      "question": "Toolformer 怎么判断一个 API 调用值得保留？",
+      "answerable": true,
+      "paper": "Toolformer",
+      "pages": [
+        2,
+        3
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "we thus only keep API calls for which"
+    },
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "Toolformer 怎么判断一个 API 调用值得保留？",
+    "queries": [
+      "Toolformer 怎么判断一个 API 调用值得保留？"
+    ],
+    "scores": [
+      0.4155670404434204
+    ],
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 3,
+        "score": 0.4155670404434204
+      },
+      {
+        "paper": "Toolformer",
+        "page": 9,
+        "score": 0.42419856786727905
+      },
+      {
+        "paper": "Toolformer",
+        "page": 10,
+        "score": 0.4304409921169281
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q15",
+    "q": {
+      "id": "q15",
+      "question": "哪个模型用到了计算器、问答系统、搜索引擎、翻译系统和日历这几种工具？",
+      "answerable": true,
+      "paper": "Toolformer",
+      "pages": [
+        1,
+        4
+      ],
+      "lang": "zh",
+      "named": false,
+      "evidence": "including a calculator, a Q&A system, a search engine, a translation system, and a calendar"
+    },
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "哪个模型用到了计算器、问答系统、搜索引擎、翻译系统和日历这几种工具？",
+    "queries": [
+      "哪个模型用到了计算器、问答系统、搜索引擎、翻译系统和日历这几种工具？"
+    ],
+    "scores": [
+      0.43650615215301514
+    ],
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 4,
+        "score": 0.43650615215301514
+      },
+      {
+        "paper": "Toolformer",
+        "page": 4,
+        "score": 0.4675939381122589
+      },
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.48106375336647034
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q16",
+    "q": {
+      "id": "q16",
+      "question": "CoT是什么",
+      "answerable": true,
+      "paper": "CoT",
+      "pages": [
+        1,
+        2
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "A chain of thought is a series of intermediate natural language reasoning steps"
+    },
+    "intent": "ask",
+    "papers": [
+      "CoT"
+    ],
+    "question": "CoT是什么",
+    "queries": [
+      "CoT是什么"
+    ],
+    "scores": [
+      0.5559009313583374
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.5559009313583374
+      },
+      {
+        "paper": "ToT",
+        "page": 6,
+        "score": 0.5766174793243408
+      },
+      {
+        "paper": "ReAct",
+        "page": 5,
+        "score": 0.607628583908081
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q17",
+    "q": {
+      "id": "q17",
+      "question": "在提示里给出中间推理步骤，为什么对小模型没有帮助？",
+      "answerable": true,
+      "paper": "CoT",
+      "pages": [
+        4,
+        16
+      ],
+      "lang": "zh",
+      "named": false,
+      "evidence": "chain-of-thought prompting does not positively impact performance for small models"
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "在提示里给出中间推理步骤，为什么对小模型没有帮助？",
+    "queries": [
+      "在提示里给出中间推理步骤，为什么对小模型没有帮助？",
+      "why chain of thought prompting fails in small language models"
+    ],
+    "scores": [
+      0.42832043766975403,
+      0.40708127617836
+    ],
+    "results": [
+      {
+        "paper": "CoT",
+        "page": 16,
+        "score": 0.40708127617836
+      },
+      {
+        "paper": "CoT",
+        "page": 22,
+        "score": 0.4177258610725403
+      },
+      {
+        "paper": "CoT",
+        "page": 3,
+        "score": 0.4298464357852936
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q18",
+    "q": {
+      "id": "q18",
+      "question": "Tree of Thoughts 用了哪些搜索算法？",
+      "answerable": true,
+      "paper": "ToT",
+      "pages": [
+        2,
+        4
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "We explore two relatively simple search algorithms"
+    },
+    "intent": "ask",
+    "papers": [
+      "ToT"
+    ],
+    "question": "Tree of Thoughts 用了哪些搜索算法？",
+    "queries": [
+      "Tree of Thoughts 用了哪些搜索算法？"
+    ],
+    "scores": [
+      0.36672624945640564
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 4,
+        "score": 0.36672624945640564
+      },
+      {
+        "paper": "ToT",
+        "page": 4,
+        "score": 0.43483561277389526
+      },
+      {
+        "paper": "ToT",
+        "page": 2,
+        "score": 0.44698190689086914
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q19",
+    "q": {
+      "id": "q19",
+      "question": "On the Game of 24 task, what success rate does GPT-4 with chain-of-thought reach, and how much does deliberate search improve it?",
+      "answerable": true,
+      "paper": "ToT",
+      "pages": [
+        1,
+        6
+      ],
+      "lang": "en",
+      "named": false,
+      "evidence": "while GPT-4 with chain-of-thought prompting only solved 4% of tasks"
+    },
+    "intent": "ask",
+    "papers": [
+      "CoT",
+      "ToT"
+    ],
+    "question": "On the Game of 24 task, what success rate does GPT-4 with chain-of-thought reach, and how much does deliberate search improve it?",
+    "queries": [
+      "On the Game of 24 task, what success rate does GPT-4 with chain-of-thought reach, and how much does deliberate search improve it?"
+    ],
+    "scores": [
+      0.3938187062740326
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 5,
+        "score": 0.3938187062740326
+      },
+      {
+        "paper": "ToT",
+        "page": 6,
+        "score": 0.41905108094215393
+      },
+      {
+        "paper": "CoT",
+        "page": 21,
+        "score": 0.5289403200149536
+      },
+      {
+        "paper": "CoT",
+        "page": 23,
+        "score": 0.5369217395782471
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q20",
+    "q": {
+      "id": "q20",
+      "question": "Generative Agents 检索记忆时按哪几个因素打分？",
+      "answerable": true,
+      "paper": "GenerativeAgents",
+      "pages": [
+        2,
+        9
+      ],
+      "lang": "zh",
+      "named": true,
+      "evidence": "A memory retrieval model combines relevance, recency, and importance"
+    },
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "Generative Agents 检索记忆时按哪几个因素打分？",
+    "queries": [
+      "Generative Agents 检索记忆时按哪几个因素打分？"
+    ],
+    "scores": [
+      0.3257060647010803
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3257060647010803
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3547378182411194
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.41967761516571045
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q21",
+    "q": {
+      "id": "q21",
+      "question": "How did the agents in the simulated town end up throwing a Valentine's Day party together?",
+      "answerable": true,
+      "paper": "GenerativeAgents",
+      "pages": [
+        1,
+        7
+      ],
+      "lang": "en",
+      "named": false,
+      "evidence": "five agents, including Klaus and Maria, show up at Hobbs Cafe at 5 pm"
+    },
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "How did the agents in the simulated town end up throwing a Valentine's Day party together?",
+    "queries": [
+      "How did the agents in the simulated town end up throwing a Valentine's Day party together?"
+    ],
+    "scores": [
+      0.34503984451293945
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 7,
+        "score": 0.34503984451293945
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 16,
+        "score": 0.40019339323043823
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 15,
+        "score": 0.45867055654525757
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "q22",
+    "q": {
+      "id": "q22",
+      "question": "HyDE 是怎么用假设文档来改进检索的？",
+      "answerable": false,
+      "paper": null,
+      "pages": [],
+      "lang": "zh",
+      "named": true,
+      "evidence": ""
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "HyDE 是怎么用假设文档来改进检索的？",
+    "queries": [
+      "HyDE 是怎么用假设文档来改进检索的？",
+      "how hypothetical document embeddings improve information retrieval performance",
+      "how generating hypothetical documents enhances retrieval accuracy"
+    ],
+    "scores": [
+      0.549115777015686,
+      0.5268725156784058,
+      0.45494329929351807
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.45494329929351807
+      },
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.46355918049812317
+      },
+      {
+        "paper": "CRAG",
+        "page": 5,
+        "score": 0.46741655468940735
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q23",
+    "q": {
+      "id": "q23",
+      "question": "How does Graph of Thoughts differ from tree-based reasoning?",
+      "answerable": false,
+      "paper": null,
+      "pages": [],
+      "lang": "en",
+      "named": true,
+      "evidence": ""
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "How does Graph of Thoughts differ from tree-based reasoning?",
+    "queries": [
+      "How does Graph of Thoughts differ from tree-based reasoning?",
+      "Comparison between Graph of Thoughts and tree-based reasoning methods",
+      "Differences between Graph of Thoughts and tree-based reasoning approaches"
+    ],
+    "scores": [
+      0.4715208411216736,
+      0.44476720690727234,
+      0.4352482557296753
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.4352482557296753
+      },
+      {
+        "paper": "ToT",
+        "page": 2,
+        "score": 0.46630096435546875
+      },
+      {
+        "paper": "ToT",
+        "page": 9,
+        "score": 0.47536370158195496
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q24",
+    "q": {
+      "id": "q24",
+      "question": "怎么把大模型量化到 4-bit 来降低显存占用？",
+      "answerable": false,
+      "paper": null,
+      "pages": [],
+      "lang": "zh",
+      "named": false,
+      "evidence": ""
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "怎么把大模型量化到 4-bit 来降低显存占用？",
+    "queries": [
+      "怎么把大模型量化到 4-bit 来降低显存占用？",
+      "4-bit quantization methods to reduce memory consumption in large language models",
+      "reducing gpu memory usage of large language models with 4-bit quantization"
+    ],
+    "scores": [
+      0.6123166680335999,
+      0.5268461108207703,
+      0.5256948471069336
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 14,
+        "score": 0.5256948471069336
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 12,
+        "score": 0.5428217053413391
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 19,
+        "score": 0.543267011642456
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "q25",
+    "q": {
+      "id": "q25",
+      "question": "红烧肉怎么做？",
+      "answerable": false,
+      "paper": null,
+      "pages": [],
+      "lang": "zh",
+      "named": false,
+      "evidence": ""
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "红烧肉怎么做？",
+    "queries": [
+      "红烧肉怎么做？"
+    ],
+    "scores": [
+      0.7671331763267517
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 5,
+        "score": 0.7671331763267517
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.7897660732269287
+      },
+      {
+        "paper": "ToT",
+        "page": 7,
+        "score": 0.7899861335754395
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f01",
+    "q": {
+      "id": "f01",
+      "type": "followup",
+      "user_input": "它一共能用哪几种工具？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "Toolformer 怎么判断一个 API 调用值得保留？"
+        },
+        {
+          "role": "assistant",
+          "text": "比较插入 API 调用前后的损失，损失下降得足够多才保留 [Toolformer, 第3页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "Toolformer"
+      ],
+      "must": [
+        "Toolformer"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Toolformer"
+    ],
+    "question": "Toolformer 一共能用哪几种工具？",
+    "queries": [
+      "Toolformer 一共能用哪几种工具？"
+    ],
+    "scores": [
+      0.4914785921573639
+    ],
+    "results": [
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.4914785921573639
+      },
+      {
+        "paper": "Toolformer",
+        "page": 10,
+        "score": 0.5012941956520081
+      },
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.5094814300537109
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f02",
+    "q": {
+      "id": "f02",
+      "type": "followup",
+      "user_input": "那这几个因素具体是怎么算分的？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "Generative Agents 检索记忆时看哪几个因素？"
+        },
+        {
+          "role": "assistant",
+          "text": "看三个因素：新近程度、重要性、相关性 [GenerativeAgents, 第9页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "GenerativeAgents"
+      ],
+      "must": [
+        "Generative Agents|GenerativeAgents"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "Generative Agents 检索记忆时的新近程度、重要性、相关性这几个因素具体是怎么算分的？",
+    "queries": [
+      "Generative Agents 检索记忆时的新近程度、重要性、相关性这几个因素具体是怎么算分的？"
+    ],
+    "scores": [
+      0.3440268933773041
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3440268933773041
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.3721067011356354
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 9,
+        "score": 0.4228067398071289
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f03",
+    "q": {
+      "id": "f03",
+      "type": "followup",
+      "user_input": "那它和 ReAct 有什么不同？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "Reflexion 的智能体是怎么从失败中学习的？"
+        },
+        {
+          "role": "assistant",
+          "text": "把失败的反馈写成一段文字反思，存进记忆，下次尝试时参考 [Reflexion, 第2页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "Reflexion",
+        "ReAct"
+      ],
+      "must": [
+        "Reflexion",
+        "ReAct"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "ReAct"
+    ],
+    "question": "Reflexion 和 ReAct 有什么不同？",
+    "queries": [
+      "Reflexion 和 ReAct 有什么不同？"
+    ],
+    "scores": [
+      0.5389370918273926
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 4,
+        "score": 0.5389370918273926
+      },
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.5623470544815063
+      },
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.5825031995773315
+      },
+      {
+        "paper": "ReAct",
+        "page": 8,
+        "score": 0.5852609276771545
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f05",
+    "q": {
+      "id": "f05",
+      "type": "followup",
+      "user_input": "它每次回答都要检索吗？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "CRAG 的检索评估器是做什么的？"
+        },
+        {
+          "role": "assistant",
+          "text": "判断检索回来的文档和问题相不相关，再决定下一步怎么做 [CRAG, 第4页]。"
+        },
+        {
+          "role": "user",
+          "text": "Self-RAG 里的反思 token 是干什么用的？"
+        },
+        {
+          "role": "assistant",
+          "text": "让模型自己判断要不要检索、资料相不相关、回答有没有依据 [Self-RAG, 第4页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "Self-RAG"
+      ],
+      "must": [
+        "Self-RAG"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Self-RAG"
+    ],
+    "question": "Self-RAG 每次回答都要检索吗？",
+    "queries": [
+      "Self-RAG 每次回答都要检索吗？"
+    ],
+    "scores": [
+      0.4164556860923767
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.4164556860923767
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 4,
+        "score": 0.4322652816772461
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 4,
+        "score": 0.4333646893501282
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f06",
+    "q": {
+      "id": "f06",
+      "type": "followup",
+      "user_input": "它和 Generative Agents 的记忆机制有什么区别？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "MemGPT 是怎么管理长期记忆的？"
+        },
+        {
+          "role": "assistant",
+          "text": "论文库里没有找到相关内容。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "GenerativeAgents"
+      ],
+      "must": [
+        "MemGPT",
+        "Generative Agents|GenerativeAgents"
+      ],
+      "answerable": false
+    },
+    "intent": "ask",
+    "papers": [
+      "GenerativeAgents"
+    ],
+    "question": "MemGPT 和 Generative Agents 的记忆机制有什么区别？",
+    "queries": [
+      "MemGPT 和 Generative Agents 的记忆机制有什么区别？",
+      "memory mechanism differences between MemGPT and Generative Agents",
+      "comparing memory architectures of MemGPT and Generative Agents"
+    ],
+    "scores": [
+      0.4745222330093384,
+      0.45691603422164917,
+      0.4400162100791931
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.4400162100791931
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 2,
+        "score": 0.44600623846054077
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 4,
+        "score": 0.44827908277511597
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f07",
+    "q": {
+      "id": "f07",
+      "type": "followup",
+      "user_input": "刚才那个问题能再讲详细点吗？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "RAG 里的非参数化记忆指什么？"
+        },
+        {
+          "role": "assistant",
+          "text": "指维基百科的稠密向量索引，由检索器去查 [RAG, 第1页]。"
+        },
+        {
+          "role": "user",
+          "text": "在吗"
+        },
+        {
+          "role": "assistant",
+          "text": "在的，想了解哪篇论文？"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "RAG"
+      ],
+      "must": [
+        "RAG",
+        "非参数化"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG 里的非参数化记忆指什么？能再讲详细点吗？",
+    "queries": [
+      "RAG 里的非参数化记忆指什么？能再讲详细点吗？"
+    ],
+    "scores": [
+      0.4535248577594757
+    ],
+    "results": [
+      {
+        "paper": "RAG",
+        "page": 2,
+        "score": 0.4535248577594757
+      },
+      {
+        "paper": "RAG",
+        "page": 1,
+        "score": 0.45776376128196716
+      },
+      {
+        "paper": "RAG",
+        "page": 2,
+        "score": 0.45779678225517273
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f10",
+    "q": {
+      "id": "f10",
+      "type": "followup",
+      "user_input": "显卡驱动怎么更新？",
+      "summary": "",
+      "history": [
+        {
+          "role": "user",
+          "text": "ReAct 是怎么把推理和行动结合起来的？"
+        },
+        {
+          "role": "assistant",
+          "text": "让模型交替生成推理和动作，动作拿到的结果再用来继续推理 [ReAct, 第2页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [],
+      "must": [
+        "显卡驱动"
+      ],
+      "answerable": false
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "显卡驱动怎么更新？",
+    "queries": [
+      "显卡驱动怎么更新？"
+    ],
+    "scores": [
+      0.7894173264503479
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 15,
+        "score": 0.7894173264503479
+      },
+      {
+        "paper": "ReAct",
+        "page": 14,
+        "score": 0.8029192686080933
+      },
+      {
+        "paper": "ReAct",
+        "page": 15,
+        "score": 0.8047126531600952
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "f14",
+    "q": {
+      "id": "f14",
+      "type": "followup",
+      "user_input": "它在哪些任务上做了实验？",
+      "summary": "用户问了 ReAct 是怎么把推理和行动结合起来的，助手回答是让模型交替生成推理和动作。",
+      "history": [
+        {
+          "role": "user",
+          "text": "在吗"
+        },
+        {
+          "role": "assistant",
+          "text": "在的，想了解哪篇论文？"
+        },
+        {
+          "role": "user",
+          "text": "辛苦了"
+        },
+        {
+          "role": "assistant",
+          "text": "不客气，还有想问的可以继续。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "ReAct"
+      ],
+      "must": [
+        "ReAct"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "ReAct"
+    ],
+    "question": "ReAct 在哪些任务上做了实验？",
+    "queries": [
+      "ReAct 在哪些任务上做了实验？"
+    ],
+    "scores": [
+      0.3529450595378876
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 8,
+        "score": 0.3529450595378876
+      },
+      {
+        "paper": "ReAct",
+        "page": 3,
+        "score": 0.3759672939777374
+      },
+      {
+        "paper": "ReAct",
+        "page": 7,
+        "score": 0.39062535762786865
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f15",
+    "q": {
+      "id": "f15",
+      "type": "followup",
+      "user_input": "它和最开始问的那篇有什么区别？",
+      "summary": "用户先问了 CRAG 的检索评估器是做什么的，助手回答是判断文档和问题相不相关；接着问了 Toolformer 怎么判断 API 调用值得保留，助手回答是比较插入调用前后的损失。",
+      "history": [
+        {
+          "role": "user",
+          "text": "Self-RAG 里的反思 token 是干什么用的？"
+        },
+        {
+          "role": "assistant",
+          "text": "让模型自己判断要不要检索、资料相不相关、回答有没有依据 [Self-RAG, 第4页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [
+        "Self-RAG",
+        "CRAG"
+      ],
+      "must": [
+        "Self-RAG",
+        "CRAG"
+      ],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "CRAG"
+    ],
+    "question": "Self-RAG 和 CRAG 有什么区别？",
+    "queries": [
+      "Self-RAG 和 CRAG 有什么区别？"
+    ],
+    "scores": [
+      0.336966335773468
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 15,
+        "score": 0.336966335773468
+      },
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.43524235486984253
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.4693208932876587
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 3,
+        "score": 0.4698829650878906
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "f16",
+    "q": {
+      "id": "f16",
+      "type": "followup",
+      "user_input": "最开始问的那个问题，现在能回答了吗？",
+      "summary": "用户先问了 MemGPT 怎么管理长期记忆，论文库里没有找到；接着问了 Tree of Thoughts 用了哪些搜索算法，助手回答是 BFS 和 DFS。",
+      "history": [
+        {
+          "role": "user",
+          "text": "ReAct 是怎么把推理和行动结合起来的？"
+        },
+        {
+          "role": "assistant",
+          "text": "让模型交替生成推理和动作，动作拿到的结果再用来继续推理 [ReAct, 第2页]。"
+        }
+      ],
+      "intent": "ask",
+      "papers": [],
+      "must": [
+        "MemGPT"
+      ],
+      "answerable": false
+    },
+    "intent": "ask",
+    "papers": [],
+    "question": "MemGPT 怎么管理长期记忆这个问题，现在能回答了吗？",
+    "queries": [
+      "MemGPT 怎么管理长期记忆这个问题，现在能回答了吗？",
+      "MemGPT long-term memory management methods",
+      "MemGPT memory management mechanism and architecture"
+    ],
+    "scores": [
+      0.5593639016151428,
+      0.49910348653793335,
+      0.5812358856201172
+    ],
+    "results": [
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.5812358856201172
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 2,
+        "score": 0.6032952070236206
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.6119482517242432
+      }
+    ],
+    "decision": "no_answer"
+  },
+  {
+    "id": "c01",
+    "q": {
+      "id": "c01",
+      "type": "compare",
+      "user_input": "ReAct 和 Toolformer 在使用工具上有什么不同？",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "ReAct",
+        "Toolformer"
+      ],
+      "must": [],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "ReAct",
+      "Toolformer"
+    ],
+    "question": "ReAct 和 Toolformer 在使用工具上有什么不同？",
+    "queries": [
+      "ReAct 和 Toolformer 在使用工具上有什么不同？"
+    ],
+    "scores": [
+      0.4774776101112366
+    ],
+    "results": [
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.4774776101112366
+      },
+      {
+        "paper": "ReAct",
+        "page": 9,
+        "score": 0.5004419684410095
+      },
+      {
+        "paper": "Toolformer",
+        "page": 1,
+        "score": 0.5321548581123352
+      },
+      {
+        "paper": "Toolformer",
+        "page": 10,
+        "score": 0.5330672264099121
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c02",
+    "q": {
+      "id": "c02",
+      "type": "compare",
+      "user_input": "How does Self-RAG differ from the original RAG?",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "Self-RAG",
+        "RAG"
+      ],
+      "must": [],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Self-RAG",
+      "RAG"
+    ],
+    "question": "How does Self-RAG differ from the original RAG?",
+    "queries": [
+      "How does Self-RAG differ from the original RAG?"
+    ],
+    "scores": [
+      0.4735163152217865
+    ],
+    "results": [
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.4735163152217865
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.48040926456451416
+      },
+      {
+        "paper": "RAG",
+        "page": 2,
+        "score": 0.5983579754829407
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.604072093963623
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c03",
+    "q": {
+      "id": "c03",
+      "type": "compare",
+      "user_input": "思维链和思维树有什么区别？",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "CoT",
+        "ToT"
+      ],
+      "must": [],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "CoT",
+      "ToT"
+    ],
+    "question": "思维链和思维树有什么区别？",
+    "queries": [
+      "思维链和思维树有什么区别？"
+    ],
+    "scores": [
+      0.530838131904602
+    ],
+    "results": [
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.530838131904602
+      },
+      {
+        "paper": "ToT",
+        "page": 3,
+        "score": 0.5356444120407104
+      },
+      {
+        "paper": "CoT",
+        "page": 24,
+        "score": 0.6157631874084473
+      },
+      {
+        "paper": "CoT",
+        "page": 3,
+        "score": 0.6260128617286682
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c04",
+    "q": {
+      "id": "c04",
+      "type": "compare",
+      "user_input": "Reflexion 和 Generative Agents 都有记忆，它们的记忆有什么不一样？",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "Reflexion",
+        "GenerativeAgents"
+      ],
+      "must": [],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "Reflexion",
+      "GenerativeAgents"
+    ],
+    "question": "Reflexion 和 GenerativeAgents 都有记忆，它们的记忆有什么不一样？",
+    "queries": [
+      "Reflexion 和 GenerativeAgents 都有记忆，它们的记忆有什么不一样？"
+    ],
+    "scores": [
+      0.4387699365615845
+    ],
+    "results": [
+      {
+        "paper": "Reflexion",
+        "page": 5,
+        "score": 0.4387699365615845
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 8,
+        "score": 0.4618418216705322
+      },
+      {
+        "paper": "Reflexion",
+        "page": 1,
+        "score": 0.4661548137664795
+      },
+      {
+        "paper": "GenerativeAgents",
+        "page": 15,
+        "score": 0.46724244952201843
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c05",
+    "q": {
+      "id": "c05",
+      "type": "compare",
+      "user_input": "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "RAG",
+        "Self-RAG",
+        "CRAG"
+      ],
+      "must": [],
+      "answerable": true
+    },
+    "intent": "ask",
+    "papers": [
+      "RAG",
+      "Self-RAG",
+      "CRAG"
+    ],
+    "question": "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式",
+    "queries": [
+      "比较一下 RAG、Self-RAG 和 CRAG 处理检索结果的方式",
+      "comparison of retrieval result processing in RAG Self-RAG and CRAG"
+    ],
+    "scores": [
+      0.34799695014953613,
+      0.3518664240837097
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.3518664240837097
+      },
+      {
+        "paper": "CRAG",
+        "page": 15,
+        "score": 0.35858333110809326
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 1,
+        "score": 0.4062051773071289
+      },
+      {
+        "paper": "Self-RAG",
+        "page": 3,
+        "score": 0.4195093512535095
+      },
+      {
+        "paper": "RAG",
+        "page": 3,
+        "score": 0.4440922141075134
+      },
+      {
+        "paper": "RAG",
+        "page": 7,
+        "score": 0.4494580924510956
+      }
+    ],
+    "decision": "answer"
+  },
+  {
+    "id": "c06",
+    "q": {
+      "id": "c06",
+      "type": "compare",
+      "user_input": "RAG 和 HyDE 的检索方式有什么区别？",
+      "summary": "",
+      "history": [],
+      "intent": "ask",
+      "papers": [
+        "RAG"
+      ],
+      "must": [],
+      "answerable": false
+    },
+    "intent": "ask",
+    "papers": [
+      "RAG"
+    ],
+    "question": "RAG 和 HyDE 的检索方式有什么区别？",
+    "queries": [
+      "RAG 和 HyDE 的检索方式有什么区别？",
+      "comparison of retrieval methods in retrieval-augmented generation and hypothetical document embeddings",
+      "retrieval mechanism differences between hypothetical document embeddings and retrieval-augmented generation"
+    ],
+    "scores": [
+      0.5074614882469177,
+      0.41174301505088806,
+      0.4342033863067627
+    ],
+    "results": [
+      {
+        "paper": "CRAG",
+        "page": 2,
+        "score": 0.4342033863067627
+      },
+      {
+        "paper": "RAG",
+        "page": 2,
+        "score": 0.43958449363708496
+      },
+      {
+        "paper": "CRAG",
+        "page": 3,
+        "score": 0.44053372740745544
+      }
+    ],
+    "decision": "no_answer"
+  }
+]
