@@ -4,6 +4,7 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings  # embedding 模
 from langchain_community.vectorstores import FAISS          # FAISS 向量库，用 load_local 读库
 from pypdf import PdfReader
 import unicodedata
+import sys                      # 用 sys.stderr，打印到错误输出
 
 load_dotenv()
 
@@ -13,7 +14,7 @@ embeddings = GoogleGenerativeAIEmbeddings(
 )
 
 db = FAISS.load_local("index",embeddings,allow_dangerous_deserialization=True)
-print(f"论文库已加载，共 {db.index.ntotal} 条")
+print(f"论文库已加载，共 {db.index.ntotal} 条",file = sys.stderr)
 
 def search(question, k=3, paper=None):
     if paper is None:
@@ -43,7 +44,7 @@ def get_full_text(paper: str):
         if text.strip() == "":
             continue
         all_text.append(f"[第{i}页]\n{text}")
-    return "\n".join(all_text)
+    return "\n\n".join(all_text)
 
 if __name__ == "__main__":
     results = search("ReAct 是怎么把推理和行动结合起来的？")
