@@ -7,6 +7,7 @@ import knowledge                   # 检索函数，import 时会加载论文库
 import os                          # 拼路径、删文件
 import requests                    # 下载 PDF，阶段 0 用过
 import time                        # 重试前等几秒
+from datetime import datetime      # 笔记上记时间
 
 
 mcp = MCPServer("paper-library", log_level="WARNING")   # 只打印警告和报错
@@ -15,6 +16,7 @@ MAX_ARXIV = 10                                # 一次最多搜几篇
 arxiv_client = arxiv.Client(page_size=10)     # 向 arXiv 发请求的客户端，自动间隔 3 秒
 MAX_PAPERS = 20                               # 论文库最多放几篇
 MAX_PAGES = 60                                # 一篇最多多少页，太长会花很多 embedding 额度
+MAX_NOTE = 5000                               # 一条笔记最多多少字
 
 
 # 下载 PDF 存到 pdf_path；连接断开或 20 秒没收到数据就重试，最多 3 次；还不行就抛异常，由 add_paper 接住
@@ -224,6 +226,32 @@ def add_paper(arxiv_id: str) -> str:
     save_papers(papers)
     return f"已下载并加入论文库：{short}（{title}），共 {count} 个片段"
 
+
+@mcp.tool()
+def save_note(paper: str, content: str) -> str:
+    """把内容存成某篇论文的笔记。paper 是论文简称，必须是论文库里有的；content 是要保存的完整内容。
+    同一篇论文再次保存，会接在原来的笔记后面，不会覆盖。文件名由程序决定，不用提供。"""
+    # 1. 只允许清单里有的简称，文件名就不会跑到别处去
+    names = [p["short"] for p in load_papers()]
+    if paper not in names:
+        return f"错误：论文库里没有 {paper}，现有：{'、'.join(names)}"
+
+    # 2. 检查内容
+    if content.strip() == "":
+        return "错误：笔记内容不能为空"
+    if len(content) > MAX_NOTE:
+        return f"错误：笔记有 {len(content)} 个字，超过上限 {MAX_NOTE} 个字"
+
+    # 3. 写文件，"a" 表示接在后面写
+    note_path = os.path.join("notes", f"{paper}.md")
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+    try:
+        os.makedirs("notes", exist_ok=True)
+        with open(note_path, "a", encoding="utf-8") as f:
+            f.write(f"## {now}\n\n（由助手生成，引用前请核对原文）\n\n{content.strip()}\n\n")
+    except Exception as e:
+        return f"错误：保存笔记失败，{e}"
+    return f"已保存到 {note_path}"
 
 
 if __name__ == "__main__":
