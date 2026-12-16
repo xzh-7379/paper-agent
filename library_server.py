@@ -1,11 +1,14 @@
 import json                        # 读 papers.json，把结果转成 JSON 文字
-import sys
+import re                          # 用正则去掉编号后面的 v1、v2
+import arxiv                       # 搜 arXiv，阶段 0 下载论文时用过
 
 from mcp.server import MCPServer   # 官方 SDK 的服务器类
 import knowledge                   # 检索函数，import 时会加载论文库
 
 mcp = MCPServer("paper-library", log_level="WARNING")   # 只打印警告和报错
 MAX_K = 10                         # 一次最多返回几块
+MAX_ARXIV = 10                                # 一次最多搜几篇
+arxiv_client = arxiv.Client(page_size=10)     # 向 arXiv 发请求的客户端，自动间隔 3 秒
 
 # 读论文清单，返回列表
 def load_papers():
@@ -74,6 +77,40 @@ def get_paper_text(paper: str) -> str:
         return knowledge.get_full_text(paper)
     except Exception as e:
         return f"错误：读取全文失败，{e}"
+
+
+@mcp.tool()
+def search_arxiv(query: str, max_results: int = 5) -> str:
+    """去 arXiv 搜论文，返回 JSON 列表，每篇有 arXiv 编号、标题、年份、摘要开头、是否已在论文库里（in_library）。
+    query 用英文关键词或英文标题，中文搜不到；max_results 是最多返回几篇，1 到 10。
+    只搜索，不会下载，也不会加进论文库。"""
+
+    if query.strip() == "" or max_results < 1 or max_results > MAX_ARXIV:
+        return f"错误：问题不应为空或返回结果数应在1到{MAX_ARXIV} 之间"
+
+    try:
+        search = arxiv.Search(query=query, max_results=max_results)
+        results = list(arxiv_client.results(search))
+    except Exception as e:
+        return f"错误：{e}"
+
+    if len(results) < 1:
+        return "错误：arXiv 上没有找到，换几个英文关键词再试"
+
+    # 4. 整理成普通字典，转成文字
+    library_ids = [p["arxiv_id"] for p in load_papers()]  # 库里已有论文的编号
+    papers = []
+    for r in results:
+        arxiv_id = re.sub(r"v\d+$", "", r.get_short_id())  # 2310.08560v2 → 2310.08560
+        papers.append({
+            "arxiv_id": arxiv_id,
+            "title": " ".join(r.title.split()),  # 去掉标题里的换行
+            "year": r.published.year,
+            "summary": " ".join(r.summary.split())[:300],  # 去掉换行，只留前 300 个字
+            "in_library": arxiv_id in library_ids,  # 已经在库里就是 True
+        })
+    return json.dumps(papers, ensure_ascii=False)
+
 
 
 if __name__ == "__main__":
