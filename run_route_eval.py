@@ -1,9 +1,13 @@
 # 阶段 5.6：只测 understand 节点（意图、论文、追问补全），不检索、不回答。
 # 每一轮的结果单独存成文件：已经跑完的轮直接读，中途报错后重新运行会接着跑。
+# 6.5 起论文清单从 MCP 服务端拿，固定用 backup_9papers。
+import asyncio
 import json
 import os
 import time
+from langchain.mcp import MCPAdapter
 from langchain_core.messages import HumanMessage, AIMessage
+import library_client as client
 import agent
 
 VERSION = "v1"   # 以后改了 understand 的提示词，就换成 v2，不要覆盖旧成绩
@@ -40,30 +44,45 @@ def full_question_ok(q, full_question):
     return True
 
 
-os.makedirs("eval_results", exist_ok=True)
-all_rounds = []
-for n in range(1, ROUNDS + 1):
-    path = f"eval_results/understand_{VERSION}_{n}.json"
-    if os.path.exists(path):
-        print(f"第 {n} 轮：读取已有结果 {path}")
-        with open(path, "r", encoding="utf-8") as f:
-            all_rounds.append(json.load(f))
-        continue
-
-    print(f"\n===== 第 {n} 轮，共 {len(questions)} 题 =====")
+# 跑一轮，返回 {题号: understand 的结果}
+async def run_round():
     answers = {}
-    for q in questions:
-        print(f"--- {q['id']}  {q['user_input']}")
-        out = agent.understand_node(make_state(q))
-        answers[q["id"]] = {
-            "intent": out["intent"],
-            "papers": out["papers"],
-            "question": out["question"],
-        }
-        time.sleep(2)   # 放慢一点，减少撞上每分钟次数限制
-    with open(path, "w", encoding="utf-8") as f:   # 一轮全跑完才存
-        f.write(json.dumps(answers, indent=2, ensure_ascii=False))
-    all_rounds.append(answers)
+    transport = client.make_transport("backup_9papers")
+    async with MCPAdapter(transport) as adapter:
+        await client.load_tools(adapter)
+        for q in questions:
+            print(f"--- {q['id']}  {q['user_input']}")
+            out = await agent.understand_node(make_state(q))
+            answers[q["id"]] = {
+                "intent": out["intent"],
+                "papers": out["papers"],
+                "question": out["question"],
+            }
+            time.sleep(2)   # 放慢一点，减少撞上每分钟次数限制
+    return answers
+
+
+# 把几轮都做完。已经有文件的轮直接读，不连服务端
+async def run_all_rounds():
+    all_rounds = []
+    for n in range(1, ROUNDS + 1):
+        path = f"eval_results/understand_{VERSION}_{n}.json"
+        if os.path.exists(path):
+            print(f"第 {n} 轮：读取已有结果 {path}")
+            with open(path, "r", encoding="utf-8") as f:
+                all_rounds.append(json.load(f))
+            continue
+
+        print(f"\n===== 第 {n} 轮，共 {len(questions)} 题 =====")
+        answers = await run_round()
+        with open(path, "w", encoding="utf-8") as f:   # 一轮全跑完才存
+            f.write(json.dumps(answers, indent=2, ensure_ascii=False))
+        all_rounds.append(answers)
+    return all_rounds
+
+
+os.makedirs("eval_results", exist_ok=True)
+all_rounds = asyncio.run(run_all_rounds())   # 几轮共用一次启动
 
 
 # ========== 算分 ==========

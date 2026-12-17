@@ -1,8 +1,12 @@
 # 阶段 5.6 对照组：16 道新题（追问 10、对比 6）不经过 understand，直接用原话走 loop 流程，
 # 再和 full 模式的成绩放在一起比，看阶段 5 的补全问题、分开检索有没有用。
 # 每做完一题就存一次，中途断了重新运行同一条命令会接着跑。
+# 6.5 起通过 MCP 服务端检索，固定用 backup_9papers。
+import asyncio
 import json
 import os
+from langchain.mcp import MCPAdapter
+import library_client as client
 import agent
 
 ROUNDS = 3
@@ -19,35 +23,43 @@ def load(path):
 
 
 # ========== 第一部分：跑 loop ==========
+# 跑一轮里还没做的题，每做完一题就存一次
+async def run_round(path, results):
+    done_ids = [r["id"] for r in results]
+    transport = client.make_transport("backup_9papers")
+    async with MCPAdapter(transport) as adapter:
+        await client.load_tools(adapter)
+        for q in questions:
+            if q["id"] in done_ids:
+                continue
+            # 和 run_eval.py 的 loop 模式一样：question 和 query 都直接用原话，没有历史、没有 papers
+            state = {"question": q["user_input"], "query": q["user_input"], "retries": 0}
+            queries = []
+            while True:
+                state.update(await agent.retrieve_node(state))
+                state.update(agent.grade_node(state))
+                queries.append(state["query"])
+                next_step = agent.route(state)
+                if next_step == "rewrite":
+                    state.update(agent.rewrite_node(state))
+                else:
+                    break
+
+            chunks = []
+            for c in state["chunks"]:
+                chunks.append({"paper": c["paper"], "page": c["page"], "score": c["score"]})
+            results.append({"id": q["id"], "queries": queries, "results": chunks, "decision": next_step})
+            print(f"{q['id']}  「{q['user_input']}」 检索 {len(queries)} 次  → {next_step}")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(json.dumps(results, indent=2, ensure_ascii=False))
+
+
 for n in range(1, ROUNDS + 1):
     path = f"eval_results/control_{n}.json"
     results = load(path)
-    done_ids = [r["id"] for r in results]
-    print(f"\n===== 对照组第 {n} 轮，已完成 {len(done_ids)}/{len(questions)} =====")
-
-    for q in questions:
-        if q["id"] in done_ids:
-            continue
-        # 和 run_eval.py 的 loop 模式一样：question 和 query 都直接用原话，没有历史、没有 papers
-        state = {"question": q["user_input"], "query": q["user_input"], "retries": 0}
-        queries = []
-        while True:
-            state.update(agent.retrieve_node(state))
-            state.update(agent.grade_node(state))
-            queries.append(state["query"])
-            next_step = agent.route(state)
-            if next_step == "rewrite":
-                state.update(agent.rewrite_node(state))
-            else:
-                break
-
-        chunks = []
-        for doc, score in state["chunks"]:
-            chunks.append({"paper": doc.metadata["paper"], "page": doc.metadata["page"], "score": float(score)})
-        results.append({"id": q["id"], "queries": queries, "results": chunks, "decision": next_step})
-        print(f"{q['id']}  「{q['user_input']}」 检索 {len(queries)} 次  → {next_step}")
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(json.dumps(results, indent=2, ensure_ascii=False))
+    print(f"\n===== 对照组第 {n} 轮，已完成 {len(results)}/{len(questions)} =====")
+    if len(results) < len(questions):      # 这一轮跑完了就不用连服务端
+        asyncio.run(run_round(path, results))
 
 
 # ========== 第二部分：和 full 放在一起算分 ==========
