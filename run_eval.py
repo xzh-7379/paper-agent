@@ -11,7 +11,7 @@ import agent       # 用里面的 understand_node、retrieve_node、grade_node�
 MODE = "full"      # 开关：base 是基线（只检索一次），loop 是闭环（检索 → 判断 → 改写 → 再检索），full 是完整流程（先 understand 再走闭环）
 LOOP_RUN = 7       # 闭环第几次运行：文件存在就读，不存在就跑一次新的并存成这个编号
 FULL_RUN = 4       # 完整流程第几次运行，规则和 LOOP_RUN 一样（1–3 是阶段 5 的，4 是换成 MCP 以后的）
-TRY = True         # True：试跑，只做头尾各 2 道题，存到单独的文件；False：正式跑全部题
+TRY = False        # True：试跑，只做头尾各 2 道题，存到单独的文件；False：正式跑全部题
 
 if MODE == "loop":
     RAW_PATH = f"eval_results/raw_results_loop_{LOOP_RUN}.json"

@@ -7,7 +7,7 @@ import sys
 
 LOOP = 7   # 老题和哪一次 loop 成绩比
 
-runs = [1, 2, 3]
+runs = [1, 2, 3, 4]
 if len(sys.argv) > 1:
     runs = [int(sys.argv[1])]
 
