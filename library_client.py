@@ -3,6 +3,7 @@ import os                                              # 拼路径
 import sys                                             # sys.executable：当前这个 Python
 from fastmcp.client.transports import StdioTransport   # 负责启动服务器程序，和它通信
 import json          # 把服务端返回的 JSON 文字变回列表
+import run_log       # 记下每个节点调了哪些工具
 
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))      # 项目文件夹
 SERVER_FILE = os.path.join(PROJECT_DIR, "library_server.py")  # 服务器文件
@@ -66,6 +67,9 @@ async def call_tool(name, args):
     # 1. 没有这个工具
     if name not in TOOLS_BY_NAME:
         return f"错误：没有 {name} 这个工具，可用的工具有：{'、'.join(TOOLS_BY_NAME)}"
+
+    # 记进日志：所有工具调用都经过这里，在这里记一个都漏不掉
+    run_log.current["tools"].append(name)
 
     # 2. 调用工具，等服务器返回结果
     try:

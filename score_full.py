@@ -1,5 +1,5 @@
 # 阶段 5.6：给 full 模式的结果算分。只读文件，不调模型，不花额度。
-# python score_full.py      算第 1、2、3 次（没跑的会跳过）
+# python score_full.py      算第 4、5、6 次（换成 MCP 以后的 3 次，阶段 7 最终评测；没跑的会跳过）
 # python score_full.py 0    只算第 0 次（试跑用）
 import json
 import os
@@ -7,7 +7,7 @@ import sys
 
 LOOP = 7   # 老题和哪一次 loop 成绩比
 
-runs = [1, 2, 3, 4]
+runs = [4, 5, 6]
 if len(sys.argv) > 1:
     runs = [int(sys.argv[1])]
 
