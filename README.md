@@ -59,7 +59,7 @@ understand ─┬─ ask：retrieve → grade →（rewrite → retrieve，最�
 需要 Python 3.12、[uv](https://docs.astral.sh/uv/)，以及一个 Gemini API Key（Google AI Studio 免费申请）。
 
 ```bash
-git clone <仓库地址>
+git clone https://github.com/xzh-7379/paper-agent.git
 cd paper-agent
 echo "GEMINI_API_KEY=你的Key" > .env
 uv venv
