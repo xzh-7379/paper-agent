@@ -1448,3 +1448,25 @@ k=3，距离越小越相似。
 - 简历那条改成「记录各节点耗时与工具调用」，不写 token
 - 问答清单要单独写：评测是怎么设计的、阶段 7 卡过的几处（装饰器、config、日志和返回值分开、retrieve 为什么不算模型调用、为什么不记 token）、每个文件干什么
 - 推 GitHub 前清理 `try_log.py`、`try_wrap.py`、`try_cite.py` 等只测一小步的文件
+---
+
+## 阶段 8：收尾和包装（2026-12-19）
+
+### 8.1 修 bug：压缩记忆时没有 await
+
+- 现象：写 README 前检查代码时发现。`compress_node` 是普通 `def`，里面 `summary = make_summary(...)` 没有 `await`，而 `make_summary` 在阶段 7 已经改成了 `async def`
+- 后果：函数不会执行，`summary` 拿到的是一个没开始跑的任务（`<coroutine object ...>`），存档转 msgpack 时会出错。只有同一个对话连着聊超过 5 轮才会走到 compress
+- 为什么一直没发现：
+  - 5.4 测压缩时 `make_summary` 还是普通函数；6.8 的演示对话也是在阶段 7 改之前
+  - 评测脚本直接调节点、不走 compress；`run_timing.py` 每道题一个 thread_id，只聊一轮
+- 解决：`compress_node` 改成 `async def`，调用时加 `await`；`run_log.logged` 会自己判断节点是不是 async，不用改
+- 验证：同一个对话聊 6 轮（你好、你能干嘛、ReAct是什么、谢谢、库里有哪些论文、早上好），记忆条数 2、4、6、8、10、6，第 6 轮打印出中文摘要
+- 教训：把一个函数改成 async 以后，要搜一遍所有调用它的地方；评测覆盖不到的路径（连续多轮）要专门测。和 6.5 问题 3 漏 `await` 是同一类
+
+### 8.2 推 GitHub 前定下来的事
+
+- **`papers.json` 放 9 篇**：别人照着 README 跑，能自己演示「库里没有 MemGPT → 去 arXiv 搜 → 确认加入」；评测用的也是 9 篇；建库 804 次 embedding，在免费层一天 1000 次以内。本地真正的论文库也从 `backup_9papers/` 恢复成 9 篇，清单和向量库保持一致
+- **清理**：删掉只测一小步的 `try_*.py`、`practice.py`、`compare_run.py`（5.6 对比两次 loop 用的，结论已经记在 DEVLOG）
+- **依赖**：环境没有 `pyproject.toml`，用 `uv pip freeze > requirements.txt` 导出
+- `library_client.py` 注释里的本机路径改成 `~/Code/paper-agent`
+- 写了一页 README（做什么、架构图、怎么运行、评测结果、已知不足）

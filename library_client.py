@@ -10,8 +10,8 @@ SERVER_FILE = os.path.join(PROJECT_DIR, "library_server.py")  # 服务器文件
 TOOLS_BY_NAME = {}                                     # 工具名 → 工具，连上以后才装进来
 
 # PROJECT_DIR                    +  library_dir       =  cwd
-# /Users/xzh/Code/paper-agent    +  backup_9papers    =  /Users/xzh/Code/paper-agent/backup_9papers
-# /Users/xzh/Code/paper-agent    +  .                 =  /Users/xzh/Code/paper-agent/.
+# ~/Code/paper-agent             +  backup_9papers    =  ~/Code/paper-agent/backup_9papers
+# ~/Code/paper-agent             +  .                 =  ~/Code/paper-agent/.
 # 准备好「怎么启动服务器」。library_dir 决定用哪个论文库：
 # "." 是真正的库，"backup_9papers" 是评测用的
 def make_transport(library_dir):

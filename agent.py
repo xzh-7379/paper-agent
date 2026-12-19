@@ -476,10 +476,10 @@ def give_up_node(state):
 def remember_node(state):
     return{"messages":[HumanMessage(content=state["user_input"]),AIMessage(content=state["answer"])]}
 
-def compress_node(state):
+async def compress_node(state):        # make_summary 是 async def，所以这里也要 async，调用时 await
     old_messages = state["messages"][:-KEEP_MESSAGES]
     old_summary = state.get("summary", "")
-    summary = make_summary(old_summary, old_messages)
+    summary = await make_summary(old_summary, old_messages)
     print(f"[compress] 压缩了 {len(old_messages)} 条旧消息，新摘要：{summary}")
     remove_list = []
     for msg in old_messages:
